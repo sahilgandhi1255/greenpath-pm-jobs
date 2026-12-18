@@ -9250,7 +9250,7 @@
     "title": "Product Manager - Agent Experience (Fluency in French & English required)",
     "company": "Kaluza",
     "companyInitials": "KA",
-    "companyColor": "#16A34A",
+    "companyColor": "#9333EA",
     "roleCategory": "AI & Growth PM",
     "shortRoleType": "AI PM",
     "experience": "3-6 yrs",
@@ -9287,14 +9287,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 27
+    "applicantCount": 34
   },
   {
     "id": "job-636c0e0f",
     "title": "Senior Product Manager",
     "company": "Alohi",
     "companyInitials": "AL",
-    "companyColor": "#EA580C",
+    "companyColor": "#CA8A04",
     "roleCategory": "Senior Product Manager",
     "shortRoleType": "SPM",
     "experience": "3-6 yrs",
@@ -9331,14 +9331,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 43
+    "applicantCount": 45
   },
   {
     "id": "job-eab624ce",
     "title": "Product Manager - Payments",
     "company": "Fastned",
     "companyInitials": "FA",
-    "companyColor": "#EA580C",
+    "companyColor": "#4F46E5",
     "roleCategory": "Product Manager",
     "shortRoleType": "PM",
     "experience": "3-6 yrs",
@@ -9375,14 +9375,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 38
+    "applicantCount": 21
   },
   {
     "id": "job-1e5e4b36",
     "title": "Product Manager - Charging",
     "company": "Fastned",
     "companyInitials": "FA",
-    "companyColor": "#DC2626",
+    "companyColor": "#CA8A04",
     "roleCategory": "Product Manager",
     "shortRoleType": "PM",
     "experience": "3-6 yrs",
@@ -9419,7 +9419,7 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 47
+    "applicantCount": 38
   },
   {
     "id": "job-bdf78432",
@@ -9558,7 +9558,7 @@
     "title": "Finance Product Manager",
     "company": "UpSlide",
     "companyInitials": "UP",
-    "companyColor": "#7C3AED",
+    "companyColor": "#0284C7",
     "roleCategory": "Product Manager",
     "shortRoleType": "PM",
     "experience": "3-6 yrs",
@@ -9595,14 +9595,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 42
+    "applicantCount": 20
   },
   {
     "id": "job-5d017e5c",
     "title": "Senior Staff Product Manager - AI Agents",
     "company": "Sonarsource",
     "companyInitials": "SO",
-    "companyColor": "#475569",
+    "companyColor": "#2563EB",
     "roleCategory": "Senior Product Manager",
     "shortRoleType": "SPM",
     "experience": "3-6 yrs",
@@ -9639,14 +9639,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 32
+    "applicantCount": 36
   },
   {
     "id": "job-dd335497",
     "title": "Product Management (Data) - Part-time (Temporary, up to 6 months)",
     "company": "Vesper",
     "companyInitials": "VE",
-    "companyColor": "#7C3AED",
+    "companyColor": "#475569",
     "roleCategory": "Product Owner",
     "shortRoleType": "PO",
     "experience": "3-6 yrs",
@@ -9683,14 +9683,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 44
+    "applicantCount": 13
   },
   {
     "id": "job-3f0d6433",
     "title": "Senior Product Owner",
     "company": "Attendi",
     "companyInitials": "AT",
-    "companyColor": "#7C3AED",
+    "companyColor": "#E11D48",
     "roleCategory": "Senior Product Manager",
     "shortRoleType": "SPM",
     "experience": "3-6 yrs",
@@ -9727,14 +9727,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 19
+    "applicantCount": 18
   },
   {
     "id": "job-cce32d5f",
     "title": "Product Manager",
     "company": "Vitestro",
     "companyInitials": "VI",
-    "companyColor": "#4F46E5",
+    "companyColor": "#059669",
     "roleCategory": "Product Manager",
     "shortRoleType": "PM",
     "experience": "3-6 yrs",
@@ -9771,7 +9771,7 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 35
+    "applicantCount": 28
   },
   {
     "id": "job-8cc8a45c",
@@ -10130,7 +10130,7 @@
     "title": "Product Owner Cloud",
     "company": "Caseware",
     "companyInitials": "CA",
-    "companyColor": "#7C3AED",
+    "companyColor": "#0891B2",
     "roleCategory": "Product Owner",
     "shortRoleType": "PO",
     "experience": "3-6 yrs",
@@ -10167,7 +10167,7 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 26
+    "applicantCount": 31
   },
   {
     "id": "job-9848bee8",
@@ -10214,7 +10214,7 @@
     ],
     "isFeatured": true,
     "isUrgent": true,
-    "applicantCount": 111
+    "applicantCount": 32
   },
   {
     "id": "job-3e8540a9",
@@ -10261,7 +10261,7 @@
     ],
     "isFeatured": true,
     "isUrgent": true,
-    "applicantCount": 42
+    "applicantCount": 136
   },
   {
     "id": "job-b64acadb",
@@ -10309,7 +10309,7 @@
     ],
     "isFeatured": true,
     "isUrgent": false,
-    "applicantCount": 51
+    "applicantCount": 59
   },
   {
     "id": "job-fd0de674",
@@ -10357,7 +10357,7 @@
     ],
     "isFeatured": true,
     "isUrgent": false,
-    "applicantCount": 137
+    "applicantCount": 102
   },
   {
     "id": "job-27948da3",
@@ -10404,7 +10404,7 @@
     ],
     "isFeatured": false,
     "isUrgent": true,
-    "applicantCount": 67
+    "applicantCount": 25
   },
   {
     "id": "job-401fff6a",
@@ -10452,7 +10452,7 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 96
+    "applicantCount": 106
   },
   {
     "id": "job-94148ccd",
@@ -10499,14 +10499,14 @@
     ],
     "isFeatured": true,
     "isUrgent": true,
-    "applicantCount": 39
+    "applicantCount": 91
   },
   {
     "id": "job-bb16676e",
     "title": "Forward Deployed Product Manager New Verticals",
     "company": "Midstream Health",
     "companyInitials": "MI",
-    "companyColor": "#16A34A",
+    "companyColor": "#475569",
     "roleCategory": "Product Manager",
     "shortRoleType": "PM",
     "experience": "2-5 yrs",
@@ -10545,16 +10545,16 @@
       "User Discovery",
       "Roadmapping"
     ],
-    "isFeatured": true,
-    "isUrgent": true,
-    "applicantCount": 61
+    "isFeatured": false,
+    "isUrgent": false,
+    "applicantCount": 82
   },
   {
     "id": "job-2cd138b0",
     "title": "Senior Product Manager",
     "company": "Pencil",
     "companyInitials": "PE",
-    "companyColor": "#4F46E5",
+    "companyColor": "#CA8A04",
     "roleCategory": "Senior Product Manager",
     "shortRoleType": "SPM",
     "experience": "2-5 yrs",
@@ -10593,16 +10593,16 @@
       "User Discovery",
       "Roadmapping"
     ],
-    "isFeatured": true,
-    "isUrgent": true,
-    "applicantCount": 65
+    "isFeatured": false,
+    "isUrgent": false,
+    "applicantCount": 17
   },
   {
     "id": "job-7f54e664",
     "title": "Director of Product Management and IT Operations",
     "company": "Self Bill Pro",
     "companyInitials": "SE",
-    "companyColor": "#D97706",
+    "companyColor": "#9333EA",
     "roleCategory": "Product Lead / Director",
     "shortRoleType": "Lead",
     "experience": "2-5 yrs",
@@ -10643,14 +10643,14 @@
     ],
     "isFeatured": false,
     "isUrgent": true,
-    "applicantCount": 21
+    "applicantCount": 64
   },
   {
     "id": "job-fd0fb2fb",
     "title": "Principal Product Manager Strategic Initiatives",
     "company": "Thyme Care",
     "companyInitials": "TH",
-    "companyColor": "#0284C7",
+    "companyColor": "#D97706",
     "roleCategory": "Senior Product Manager",
     "shortRoleType": "SPM",
     "experience": "2-5 yrs",
@@ -10691,14 +10691,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 56
+    "applicantCount": 93
   },
   {
     "id": "job-dddc7bbd",
     "title": "Technical Product Manager AI Stockbroking App",
     "company": "Bjak",
     "companyInitials": "BJ",
-    "companyColor": "#9333EA",
+    "companyColor": "#475569",
     "roleCategory": "Technical Product Manager",
     "shortRoleType": "TPM",
     "experience": "2-5 yrs",
@@ -10739,14 +10739,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 48
+    "applicantCount": 33
   },
   {
     "id": "job-36f7999d",
     "title": "Senior Growth Product Manager AI Native",
     "company": "Magic Eden",
     "companyInitials": "MA",
-    "companyColor": "#0D9488",
+    "companyColor": "#059669",
     "roleCategory": "Senior Product Manager",
     "shortRoleType": "SPM",
     "experience": "2-5 yrs",
@@ -10787,14 +10787,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 76
+    "applicantCount": 90
   },
   {
     "id": "job-61d29101",
     "title": "Senior Product Manager Platform",
     "company": "Delinea",
     "companyInitials": "DE",
-    "companyColor": "#16A34A",
+    "companyColor": "#7C3AED",
     "roleCategory": "Senior Product Manager",
     "shortRoleType": "SPM",
     "experience": "2-5 yrs",
@@ -10833,16 +10833,16 @@
       "User Discovery",
       "Roadmapping"
     ],
-    "isFeatured": false,
-    "isUrgent": false,
-    "applicantCount": 76
+    "isFeatured": true,
+    "isUrgent": true,
+    "applicantCount": 52
   },
   {
     "id": "job-6e119206",
     "title": "Product Manager AI",
     "company": "YipitData",
     "companyInitials": "YI",
-    "companyColor": "#E11D48",
+    "companyColor": "#CA8A04",
     "roleCategory": "AI & Growth PM",
     "shortRoleType": "AI PM",
     "experience": "2-5 yrs",
@@ -10881,16 +10881,16 @@
       "User Discovery",
       "Roadmapping"
     ],
-    "isFeatured": false,
+    "isFeatured": true,
     "isUrgent": false,
-    "applicantCount": 23
+    "applicantCount": 19
   },
   {
     "id": "job-84c6a821",
     "title": "Product Owner, Integrations",
     "company": "agiloft",
     "companyInitials": "AG",
-    "companyColor": "#059669",
+    "companyColor": "#0D9488",
     "roleCategory": "Product Owner",
     "shortRoleType": "PO",
     "experience": "2-5 yrs",
@@ -10927,14 +10927,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 20
+    "applicantCount": 94
   },
   {
     "id": "job-653fabf2",
     "title": "Head of Product",
     "company": "Impruvon",
     "companyInitials": "IM",
-    "companyColor": "#D97706",
+    "companyColor": "#475569",
     "roleCategory": "Product Lead / Director",
     "shortRoleType": "Lead",
     "experience": "2-5 yrs",
@@ -10971,14 +10971,14 @@
     ],
     "isFeatured": false,
     "isUrgent": true,
-    "applicantCount": 89
+    "applicantCount": 76
   },
   {
     "id": "job-0ea9d412",
     "title": "Senior Product Manager",
     "company": "Intermedia",
     "companyInitials": "IN",
-    "companyColor": "#4F46E5",
+    "companyColor": "#E11D48",
     "roleCategory": "Senior Product Manager",
     "shortRoleType": "SPM",
     "experience": "2-5 yrs",
@@ -11013,16 +11013,16 @@
       "User Discovery",
       "Roadmapping"
     ],
-    "isFeatured": true,
+    "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 32
+    "applicantCount": 62
   },
   {
     "id": "job-bf9079eb",
     "title": "Sr. Product Manager - AI Builder",
     "company": "Intermedia",
     "companyInitials": "IN",
-    "companyColor": "#2563EB",
+    "companyColor": "#E11D48",
     "roleCategory": "Senior Product Manager",
     "shortRoleType": "SPM",
     "experience": "2-5 yrs",
@@ -11058,15 +11058,15 @@
       "Roadmapping"
     ],
     "isFeatured": false,
-    "isUrgent": true,
-    "applicantCount": 57
+    "isUrgent": false,
+    "applicantCount": 68
   },
   {
     "id": "job-9c451f26",
     "title": "Director - Product Management",
     "company": "WNS Global Services",
     "companyInitials": "WN",
-    "companyColor": "#0D9488",
+    "companyColor": "#4F46E5",
     "roleCategory": "Product Lead / Director",
     "shortRoleType": "Lead",
     "experience": "2-5 yrs",
@@ -11101,7 +11101,7 @@
       "User Discovery",
       "Roadmapping"
     ],
-    "isFeatured": false,
+    "isFeatured": true,
     "isUrgent": false,
     "applicantCount": 38
   },
@@ -11110,7 +11110,7 @@
     "title": "Product Manager",
     "company": "EULER",
     "companyInitials": "EU",
-    "companyColor": "#DC2626",
+    "companyColor": "#0891B2",
     "roleCategory": "Product Manager",
     "shortRoleType": "PM",
     "experience": "2-5 yrs",
@@ -11146,15 +11146,15 @@
       "Roadmapping"
     ],
     "isFeatured": true,
-    "isUrgent": true,
-    "applicantCount": 18
+    "isUrgent": false,
+    "applicantCount": 77
   },
   {
     "id": "job-305554ee",
     "title": "Senior Product Manager, Custody",
     "company": "Paxos",
     "companyInitials": "PA",
-    "companyColor": "#2563EB",
+    "companyColor": "#7C3AED",
     "roleCategory": "Senior Product Manager",
     "shortRoleType": "SPM",
     "experience": "2-5 yrs",
@@ -11191,14 +11191,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 53
+    "applicantCount": 16
   },
   {
     "id": "job-1cc4307d",
     "title": "Lead Product Manager, Financial Institutions",
     "company": "TRM Labs",
     "companyInitials": "TR",
-    "companyColor": "#16A34A",
+    "companyColor": "#4F46E5",
     "roleCategory": "Product Lead / Director",
     "shortRoleType": "Lead",
     "experience": "2-5 yrs",
@@ -11235,14 +11235,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 34
+    "applicantCount": 22
   },
   {
     "id": "job-14fa86fd",
     "title": "Senior Product Manager, Offers & Loyalty Partnerships",
     "company": "Hopper",
     "companyInitials": "HO",
-    "companyColor": "#EA580C",
+    "companyColor": "#0284C7",
     "roleCategory": "Senior Product Manager",
     "shortRoleType": "SPM",
     "experience": "2-5 yrs",
@@ -11277,16 +11277,16 @@
       "User Discovery",
       "Roadmapping"
     ],
-    "isFeatured": true,
-    "isUrgent": true,
-    "applicantCount": 36
+    "isFeatured": false,
+    "isUrgent": false,
+    "applicantCount": 18
   },
   {
     "id": "job-adc503d9",
     "title": "Product Manager, Developer Ecosystem",
     "company": "Reddit",
     "companyInitials": "RE",
-    "companyColor": "#4F46E5",
+    "companyColor": "#16A34A",
     "roleCategory": "Product Manager",
     "shortRoleType": "PM",
     "experience": "2-5 yrs",
@@ -11323,14 +11323,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 27
+    "applicantCount": 39
   },
   {
     "id": "job-425799f0",
     "title": "Sr. Technology Partner Director, Product Partnerships",
     "company": "Databricks",
     "companyInitials": "DA",
-    "companyColor": "#DC2626",
+    "companyColor": "#059669",
     "roleCategory": "Senior Product Manager",
     "shortRoleType": "SPM",
     "experience": "2-5 yrs",
@@ -11365,16 +11365,16 @@
       "User Discovery",
       "Roadmapping"
     ],
-    "isFeatured": true,
+    "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 55
+    "applicantCount": 87
   },
   {
     "id": "job-d58fd88a",
     "title": "Product Manager, Ecosystem Relevance",
     "company": "Reddit",
     "companyInitials": "RE",
-    "companyColor": "#D97706",
+    "companyColor": "#0284C7",
     "roleCategory": "Product Manager",
     "shortRoleType": "PM",
     "experience": "2-5 yrs",
@@ -11409,16 +11409,16 @@
       "User Discovery",
       "Roadmapping"
     ],
-    "isFeatured": false,
-    "isUrgent": true,
-    "applicantCount": 61
+    "isFeatured": true,
+    "isUrgent": false,
+    "applicantCount": 45
   },
   {
     "id": "job-befe2f6b",
     "title": "Product Manager, AI Foundations",
     "company": "Reddit",
     "companyInitials": "RE",
-    "companyColor": "#16A34A",
+    "companyColor": "#CA8A04",
     "roleCategory": "AI & Growth PM",
     "shortRoleType": "AI PM",
     "experience": "2-5 yrs",
@@ -11453,16 +11453,16 @@
       "User Discovery",
       "Roadmapping"
     ],
-    "isFeatured": false,
-    "isUrgent": false,
-    "applicantCount": 70
+    "isFeatured": true,
+    "isUrgent": true,
+    "applicantCount": 59
   },
   {
     "id": "job-54066093",
     "title": "Sr. Product Manager",
     "company": "6sense",
     "companyInitials": "6S",
-    "companyColor": "#7C3AED",
+    "companyColor": "#2563EB",
     "roleCategory": "Senior Product Manager",
     "shortRoleType": "SPM",
     "experience": "2-5 yrs",
@@ -11497,16 +11497,16 @@
       "User Discovery",
       "Roadmapping"
     ],
-    "isFeatured": false,
+    "isFeatured": true,
     "isUrgent": false,
-    "applicantCount": 24
+    "applicantCount": 59
   },
   {
     "id": "job-15806b58",
     "title": "Director, Sales GTM Business Partner (Growth, Productivity & AI Transformation)",
     "company": "Life360",
     "companyInitials": "LI",
-    "companyColor": "#E11D48",
+    "companyColor": "#0D9488",
     "companyLogoUrl": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2022/02/f269bad3-221.jpeg",
     "roleCategory": "AI & Growth PM",
     "shortRoleType": "AI PM",
@@ -11547,14 +11547,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 78
+    "applicantCount": 45
   },
   {
     "id": "job-056be3b6",
     "title": "Associate Director / Director of Product Management, Signatera Hematologic Oncology (Heme)",
     "company": "Natera",
     "companyInitials": "NA",
-    "companyColor": "#0891B2",
+    "companyColor": "#CA8A04",
     "companyLogoUrl": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/06/1c3a8032-221.png",
     "roleCategory": "Associate Product Manager",
     "shortRoleType": "APM",
@@ -11593,16 +11593,16 @@
       "PRD Writing",
       "GTM"
     ],
-    "isFeatured": false,
+    "isFeatured": true,
     "isUrgent": false,
-    "applicantCount": 79
+    "applicantCount": 43
   },
   {
     "id": "job-b81b32a3",
     "title": "Director, Product",
     "company": "Teamworks",
     "companyInitials": "TE",
-    "companyColor": "#4F46E5",
+    "companyColor": "#9333EA",
     "companyLogoUrl": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/11/de7f1534a7c5-221.webp",
     "roleCategory": "Product Lead / Director",
     "shortRoleType": "Lead",
@@ -11643,14 +11643,14 @@
     ],
     "isFeatured": true,
     "isUrgent": false,
-    "applicantCount": 20
+    "applicantCount": 53
   },
   {
     "id": "job-4bf8c2e0",
     "title": "Product Manager, Technical",
     "company": "Rithum",
     "companyInitials": "RI",
-    "companyColor": "#475569",
+    "companyColor": "#16A34A",
     "companyLogoUrl": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/06/fe3986d8-221-1.jpeg",
     "roleCategory": "Technical Product Manager",
     "shortRoleType": "TPM",
@@ -11689,16 +11689,16 @@
       "PRD Writing",
       "GTM"
     ],
-    "isFeatured": false,
+    "isFeatured": true,
     "isUrgent": false,
-    "applicantCount": 55
+    "applicantCount": 65
   },
   {
     "id": "job-4b621b54",
     "title": "Head of Product",
     "company": "Archive",
     "companyInitials": "AR",
-    "companyColor": "#DC2626",
+    "companyColor": "#7C3AED",
     "companyLogoUrl": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/06/4764136b-221.jpg",
     "roleCategory": "Product Lead / Director",
     "shortRoleType": "Lead",
@@ -11739,14 +11739,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 40
+    "applicantCount": 32
   },
   {
     "id": "job-66c31741",
     "title": "(Senior) Product Director, Local Growth",
     "company": "OKX",
     "companyInitials": "OK",
-    "companyColor": "#0891B2",
+    "companyColor": "#EA580C",
     "companyLogoUrl": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/06/c6a69151-221-1.png",
     "roleCategory": "Senior Product Manager",
     "shortRoleType": "SPM",
@@ -11787,14 +11787,14 @@
     ],
     "isFeatured": true,
     "isUrgent": false,
-    "applicantCount": 49
+    "applicantCount": 27
   },
   {
     "id": "job-8ab9af55",
     "title": "Product Manager",
     "company": "Meta",
     "companyInitials": "ME",
-    "companyColor": "#475569",
+    "companyColor": "#CA8A04",
     "companyLogoUrl": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/06/750f86a9-221.jpeg",
     "roleCategory": "Product Manager",
     "shortRoleType": "PM",
@@ -11835,14 +11835,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 47
+    "applicantCount": 55
   },
   {
     "id": "job-b85290aa",
     "title": "Senior Product Manager, Shopping",
     "company": "Babylist",
     "companyInitials": "BA",
-    "companyColor": "#0891B2",
+    "companyColor": "#D97706",
     "companyLogoUrl": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/11/ef6cce41d00b-221.webp",
     "roleCategory": "Senior Product Manager",
     "shortRoleType": "SPM",
@@ -11881,16 +11881,16 @@
       "PRD Writing",
       "GTM"
     ],
-    "isFeatured": true,
+    "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 29
+    "applicantCount": 27
   },
   {
     "id": "job-c1511bba",
     "title": "Sr. Product Manager",
     "company": "Contentstack",
     "companyInitials": "CO",
-    "companyColor": "#0891B2",
+    "companyColor": "#7C3AED",
     "companyLogoUrl": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/06/fc470980-221.jpeg",
     "roleCategory": "Senior Product Manager",
     "shortRoleType": "SPM",
@@ -11929,16 +11929,16 @@
       "PRD Writing",
       "GTM"
     ],
-    "isFeatured": false,
+    "isFeatured": true,
     "isUrgent": false,
-    "applicantCount": 52
+    "applicantCount": 69
   },
   {
     "id": "job-ecddf4b7",
     "title": "Senior Director of Product, Growth & Monetization",
     "company": "Mural",
     "companyInitials": "MU",
-    "companyColor": "#EA580C",
+    "companyColor": "#16A34A",
     "companyLogoUrl": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2022/01/9b6f1383-221.jpeg",
     "roleCategory": "Senior Product Manager",
     "shortRoleType": "SPM",
@@ -11979,14 +11979,14 @@
     ],
     "isFeatured": true,
     "isUrgent": false,
-    "applicantCount": 70
+    "applicantCount": 60
   },
   {
     "id": "job-178157e6",
     "title": "Senior Product Manager (Credit Cards) - Canada",
     "company": "NerdWallet",
     "companyInitials": "NE",
-    "companyColor": "#2563EB",
+    "companyColor": "#059669",
     "companyLogoUrl": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/11/ce9564777294-221.webp",
     "roleCategory": "Senior Product Manager",
     "shortRoleType": "SPM",
@@ -12025,16 +12025,16 @@
       "PRD Writing",
       "GTM"
     ],
-    "isFeatured": true,
+    "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 78
+    "applicantCount": 54
   },
   {
     "id": "job-69263035",
     "title": "Senior Product Manager (Credit Cards)",
     "company": "NerdWallet",
     "companyInitials": "NE",
-    "companyColor": "#CA8A04",
+    "companyColor": "#7C3AED",
     "companyLogoUrl": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/11/ce9564777294-221.webp",
     "roleCategory": "Senior Product Manager",
     "shortRoleType": "SPM",
@@ -12075,14 +12075,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 43
+    "applicantCount": 47
   },
   {
     "id": "job-b5b292f5",
     "title": "Staff Product Manager, Self-Hosted and Connected Temporal",
     "company": "Temporal Technologies",
     "companyInitials": "TE",
-    "companyColor": "#E11D48",
+    "companyColor": "#2563EB",
     "companyLogoUrl": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/06/f036daead098-221.webp",
     "roleCategory": "Senior Product Manager",
     "shortRoleType": "SPM",
@@ -12123,14 +12123,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 62
+    "applicantCount": 79
   },
   {
     "id": "job-b44d1a22",
     "title": "Director, Product Communications and Special Projects",
     "company": "Amplify",
     "companyInitials": "AM",
-    "companyColor": "#DC2626",
+    "companyColor": "#059669",
     "companyLogoUrl": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/11/574452e40fe3-221.webp",
     "roleCategory": "Product Lead / Director",
     "shortRoleType": "Lead",
@@ -12171,14 +12171,14 @@
     ],
     "isFeatured": true,
     "isUrgent": false,
-    "applicantCount": 38
+    "applicantCount": 43
   },
   {
     "id": "job-a1a69ded",
     "title": "Senior Product Manager, Field Systems (Salesforce)",
     "company": "Smartsheet",
     "companyInitials": "SM",
-    "companyColor": "#475569",
+    "companyColor": "#2563EB",
     "companyLogoUrl": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/06/8b6103bd-221.jpg",
     "roleCategory": "Senior Product Manager",
     "shortRoleType": "SPM",
@@ -12219,14 +12219,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 27
+    "applicantCount": 63
   },
   {
     "id": "job-9c990807",
     "title": "Senior Product Manager, Fraud & Risk",
     "company": "Tala",
     "companyInitials": "TA",
-    "companyColor": "#0D9488",
+    "companyColor": "#059669",
     "companyLogoUrl": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2022/02/a788b3a65c0fc717303f0b5b049cc7e6.jpeg",
     "roleCategory": "Senior Product Manager",
     "shortRoleType": "SPM",
@@ -12267,14 +12267,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 52
+    "applicantCount": 38
   },
   {
     "id": "job-16ab1327",
     "title": "Staff Product Manager, Marketing Automation - US",
     "company": "Luxury Presence",
     "companyInitials": "LU",
-    "companyColor": "#4F46E5",
+    "companyColor": "#D97706",
     "companyLogoUrl": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2022/05/f2b241fb769140fff2f70e8efaf5c0ff.jpg",
     "roleCategory": "Senior Product Manager",
     "shortRoleType": "SPM",
@@ -12313,16 +12313,16 @@
       "PRD Writing",
       "GTM"
     ],
-    "isFeatured": true,
+    "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 53
+    "applicantCount": 55
   },
   {
     "id": "job-d703d3db",
     "title": "Product Manager, Casino",
     "company": "Rush Street Interactive",
     "companyInitials": "RU",
-    "companyColor": "#16A34A",
+    "companyColor": "#EA580C",
     "companyLogoUrl": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/11/7c2df01086a1-221.webp",
     "roleCategory": "Product Manager",
     "shortRoleType": "PM",
@@ -12361,16 +12361,16 @@
       "PRD Writing",
       "GTM"
     ],
-    "isFeatured": true,
+    "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 34
+    "applicantCount": 56
   },
   {
     "id": "job-476930bb",
     "title": "Senior/Staff Product Manager - Automotive Commerce & Fintech",
     "company": "AutoFi",
     "companyInitials": "AU",
-    "companyColor": "#059669",
+    "companyColor": "#2563EB",
     "companyLogoUrl": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2021/03/Jobicy-210316102427-954089.jpg",
     "roleCategory": "Senior Product Manager",
     "shortRoleType": "SPM",
@@ -12411,14 +12411,14 @@
     ],
     "isFeatured": true,
     "isUrgent": false,
-    "applicantCount": 42
+    "applicantCount": 45
   },
   {
     "id": "job-9c7678cf",
     "title": "Revenue Product Lead",
     "company": "ClassDojo",
     "companyInitials": "CL",
-    "companyColor": "#EA580C",
+    "companyColor": "#4F46E5",
     "companyLogoUrl": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/06/656b6a00-221.png",
     "roleCategory": "Product Lead / Director",
     "shortRoleType": "Lead",
@@ -12459,14 +12459,14 @@
     ],
     "isFeatured": true,
     "isUrgent": false,
-    "applicantCount": 51
+    "applicantCount": 56
   },
   {
     "id": "job-6f480f90",
     "title": "Lead Product Manager, Digital Assets",
     "company": "CertiK",
     "companyInitials": "CE",
-    "companyColor": "#2563EB",
+    "companyColor": "#475569",
     "companyLogoUrl": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2021/03/Jobicy-210308091023-955845.jpg",
     "roleCategory": "Product Lead / Director",
     "shortRoleType": "Lead",
@@ -12507,14 +12507,14 @@
     ],
     "isFeatured": true,
     "isUrgent": false,
-    "applicantCount": 50
+    "applicantCount": 32
   },
   {
     "id": "job-3b4d7235",
     "title": "Monetization Growth Product Manager",
     "company": "ClassDojo",
     "companyInitials": "CL",
-    "companyColor": "#0284C7",
+    "companyColor": "#4F46E5",
     "companyLogoUrl": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/06/656b6a00-221.png",
     "roleCategory": "AI & Growth PM",
     "shortRoleType": "AI PM",
@@ -12553,16 +12553,16 @@
       "PRD Writing",
       "GTM"
     ],
-    "isFeatured": true,
+    "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 71
+    "applicantCount": 76
   },
   {
     "id": "job-84d4e5fc",
     "title": "0→1 Product Leader",
     "company": "ClassDojo",
     "companyInitials": "CL",
-    "companyColor": "#16A34A",
+    "companyColor": "#2563EB",
     "companyLogoUrl": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/06/656b6a00-221.png",
     "roleCategory": "Product Lead / Director",
     "shortRoleType": "Lead",
@@ -12601,16 +12601,16 @@
       "PRD Writing",
       "GTM"
     ],
-    "isFeatured": true,
+    "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 71
+    "applicantCount": 35
   },
   {
     "id": "job-82442ac9",
     "title": "Head of Product, Conversations",
     "company": "Help Scout",
     "companyInitials": "HE",
-    "companyColor": "#EA580C",
+    "companyColor": "#D97706",
     "companyLogoUrl": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2021/01/WRILS-210106163921-999274.jpg",
     "roleCategory": "Product Lead / Director",
     "shortRoleType": "Lead",
@@ -12651,14 +12651,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 69
+    "applicantCount": 37
   },
   {
     "id": "job-cdfa07ee",
     "title": "Staff Product Manager, Growth Automation & Sales Effectiveness",
     "company": "Headway.co",
     "companyInitials": "HE",
-    "companyColor": "#16A34A",
+    "companyColor": "#0284C7",
     "companyLogoUrl": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2021/12/068391a61855fb604bca051cafe3c510.jpeg",
     "roleCategory": "Senior Product Manager",
     "shortRoleType": "SPM",
@@ -12697,9 +12697,9 @@
       "PRD Writing",
       "GTM"
     ],
-    "isFeatured": true,
+    "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 27
+    "applicantCount": 60
   },
   {
     "id": "job-08a10ce0",
@@ -12946,7 +12946,7 @@
     "title": "Staff Product Manager, Infotainment Software",
     "company": "Rivianvw.tech",
     "companyInitials": "RI",
-    "companyColor": "#EA580C",
+    "companyColor": "#9333EA",
     "roleCategory": "Senior Product Manager",
     "shortRoleType": "SPM",
     "experience": "3-6 yrs",
@@ -12983,14 +12983,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 48
+    "applicantCount": 12
   },
   {
     "id": "job-bc494e56",
     "title": "Product Manager - UK Emerging Payments",
     "company": "Form3",
     "companyInitials": "FO",
-    "companyColor": "#EA580C",
+    "companyColor": "#E11D48",
     "roleCategory": "Product Manager",
     "shortRoleType": "PM",
     "experience": "3-6 yrs",
@@ -13034,7 +13034,7 @@
     "title": "Engineering Manager, Ads Product Catalogs",
     "company": "reddit",
     "companyInitials": "RE",
-    "companyColor": "#DC2626",
+    "companyColor": "#059669",
     "roleCategory": "Product Manager",
     "shortRoleType": "PM",
     "experience": "3-6 yrs",
@@ -13071,14 +13071,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 15
+    "applicantCount": 34
   },
   {
     "id": "job-aace7267",
     "title": "Senior Product Manager",
     "company": "Zable",
     "companyInitials": "ZA",
-    "companyColor": "#4F46E5",
+    "companyColor": "#9333EA",
     "roleCategory": "Senior Product Manager",
     "shortRoleType": "SPM",
     "experience": "3-6 yrs",
@@ -13115,14 +13115,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 42
+    "applicantCount": 17
   },
   {
     "id": "job-7ab6f270",
     "title": "Lead Product Quality Engineer & Test Automation",
     "company": "Neuralconcept",
     "companyInitials": "NE",
-    "companyColor": "#D97706",
+    "companyColor": "#0891B2",
     "roleCategory": "Product Lead / Director",
     "shortRoleType": "Lead",
     "experience": "3-6 yrs",
@@ -13159,14 +13159,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 16
+    "applicantCount": 38
   },
   {
     "id": "job-6b555ea4",
     "title": "Senior Product Manager - AI Services",
     "company": "CDW",
     "companyInitials": "CD",
-    "companyColor": "#0284C7",
+    "companyColor": "#059669",
     "roleCategory": "Senior Product Manager",
     "shortRoleType": "SPM",
     "experience": "2-5 yrs",
@@ -13203,14 +13203,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 70
+    "applicantCount": 19
   },
   {
     "id": "job-ca1980a1",
     "title": "Senior Product Manager",
     "company": "Vanilla Technologies",
     "companyInitials": "VA",
-    "companyColor": "#059669",
+    "companyColor": "#0284C7",
     "companyLogoUrl": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/11/64ac5619de66-221.webp",
     "roleCategory": "Senior Product Manager",
     "shortRoleType": "SPM",
@@ -13251,14 +13251,14 @@
     ],
     "isFeatured": true,
     "isUrgent": false,
-    "applicantCount": 51
+    "applicantCount": 48
   },
   {
     "id": "job-ce0d26e2",
     "title": "Senior Product Manager, Authentication",
     "company": "GitLab",
     "companyInitials": "GI",
-    "companyColor": "#9333EA",
+    "companyColor": "#0D9488",
     "companyLogoUrl": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2020/12/WRILS-201207055737-109952.jpg",
     "roleCategory": "Senior Product Manager",
     "shortRoleType": "SPM",
@@ -13297,9 +13297,9 @@
       "PRD Writing",
       "GTM"
     ],
-    "isFeatured": true,
+    "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 20
+    "applicantCount": 48
   },
   {
     "id": "job-8b27c1d1",
@@ -13396,6 +13396,671 @@
     "isFeatured": false,
     "isUrgent": false,
     "applicantCount": 75
+  },
+  {
+    "id": "job-51bebd91",
+    "title": "Senior Product Manager:in - Schlauchliner (m/w/d)",
+    "company": "Brandenburger Liner GmbH & Co. KG",
+    "companyInitials": "BR",
+    "companyColor": "#16A34A",
+    "roleCategory": "Senior Product Manager",
+    "shortRoleType": "SPM",
+    "experience": "3-6 yrs",
+    "experienceLevel": "2-5 yrs",
+    "location": "Landau",
+    "city": "Landau",
+    "workType": "On-site",
+    "source": "Indeed",
+    "url": "https://www.arbeitnow.com/jobs/companies/brandenburger-liner-gmbh-co-kg/senior-product-managerin-schlauchliner-landau-367813",
+    "datePosted": "2026-12-18",
+    "relativeDate": "Today",
+    "salary": "Competitive",
+    "tags": [
+      "Product Management"
+    ],
+    "descriptionSnippet": "Über Brandenburger Liner GmbH & Co. KG „Der beste Weg, die Zukunft vorherzusagen, ist, sie zu erfinden.“ Alan Kay, Informatiker und Technologiepionier Gestalte mit uns die nächste...",
+    "fullDescription": "Über Brandenburger Liner GmbH & Co. KG „Der beste Weg, die Zukunft vorherzusagen, ist, sie zu erfinden.“ Alan Kay, Informatiker und Technologiepionier Gestalte mit uns die nächste Generation unserer Schlauchliner und erschließe neue Anwendungen und Märkte. Wir wachsen und bieten dir die Chance, unser Produktmanagement aktiv weiterzuentwickeln – mit umfassender Produktverantwortung, strategischem Schwerpunkt und großem Gestaltungsspielraum. Wir erneuern die Infrastruktur von morgen, ohne die Welt darüber aufzureißen. Als Pioniere der Schlauchliner-Technologie entwickeln wir in Landau innovative Lösungen für die grabenlose Kanalsanierung weltweit. Dabei denken wir weit über unsere Produkte hin",
+    "responsibilities": [
+      "Own backlog prioritization, user story drafting, and sprint rituals",
+      "Align stakeholder expectations with engineering roadmaps",
+      "Analyze usage drop-offs to improve retention and customer satisfaction"
+    ],
+    "requirements": [
+      "3+ years managing software products in an agile environment",
+      "Fluency in analytics, experimentation, and user experience design",
+      "Excellent cross-team communication and problem-solving skills"
+    ],
+    "keySkills": [
+      "Product Management",
+      "Agile",
+      "User Research",
+      "Metrics",
+      "Stakeholder Alignment"
+    ],
+    "isFeatured": false,
+    "isUrgent": false,
+    "applicantCount": 40
+  },
+  {
+    "id": "job-5208a7ba",
+    "title": "Space Tech Co-Founder / Head of Product (100 % remote) (m/f/d)",
+    "company": "Ewor",
+    "companyInitials": "EW",
+    "companyColor": "#EA580C",
+    "roleCategory": "Product Lead / Director",
+    "shortRoleType": "Lead",
+    "experience": "3-6 yrs",
+    "experienceLevel": "2-5 yrs",
+    "location": "Toulouse",
+    "city": "Toulouse",
+    "workType": "Remote",
+    "source": "Indeed",
+    "url": "https://www.arbeitnow.fr/jobs/companies/ewor/space-tech-co-founder-head-of-product-100-remote-toulouse-442012",
+    "datePosted": "2026-12-18",
+    "relativeDate": "Today",
+    "salary": "Competitive",
+    "tags": [
+      "EWOR"
+    ],
+    "descriptionSnippet": "We are looking to hire ambitious entrepreneurs to start and scale their own startups. We are serial entrepreneurs, for example Paul Müller (founder Adjust, €1.2B exit) and Petter M...",
+    "fullDescription": "We are looking to hire ambitious entrepreneurs to start and scale their own startups. We are serial entrepreneurs, for example Paul Müller (founder Adjust, €1.2B exit) and Petter Made (founder SumUp, €8B) who are eager to support outlier personalities and serial entrepreneurs to build €1B+ companies. Our offer: A salary while you build your startup as you will directly be employed by us. Alternatively, you can opt for up to €500k in funding. 1:1 sparring with unicorn founders on a weekly basis Community : Access to the top 0.1% of founders, peers and investors Team building : Hiring top notch talent supported through our network (over 50,000 professionals) Distribution : Support in reaching ",
+    "responsibilities": [
+      "Own backlog prioritization, user story drafting, and sprint rituals",
+      "Align stakeholder expectations with engineering roadmaps",
+      "Analyze usage drop-offs to improve retention and customer satisfaction"
+    ],
+    "requirements": [
+      "3+ years managing software products in an agile environment",
+      "Fluency in analytics, experimentation, and user experience design",
+      "Excellent cross-team communication and problem-solving skills"
+    ],
+    "keySkills": [
+      "Product Management",
+      "Agile",
+      "User Research",
+      "Metrics",
+      "Stakeholder Alignment"
+    ],
+    "isFeatured": false,
+    "isUrgent": false,
+    "applicantCount": 29
+  },
+  {
+    "id": "job-621f4d5b",
+    "title": "Logistics Co-Founder / Head of Product (100 % remote) (m/f/d)",
+    "company": "Ewor",
+    "companyInitials": "EW",
+    "companyColor": "#D97706",
+    "roleCategory": "Product Lead / Director",
+    "shortRoleType": "Lead",
+    "experience": "3-6 yrs",
+    "experienceLevel": "2-5 yrs",
+    "location": "Duisburg",
+    "city": "Duisburg",
+    "workType": "Remote",
+    "source": "Indeed",
+    "url": "https://www.arbeitnow.com/jobs/companies/ewor/logistics-co-founder-head-of-product-100-remote-duisburg-221120",
+    "datePosted": "2026-12-18",
+    "relativeDate": "Today",
+    "salary": "Competitive",
+    "tags": [
+      "EWOR"
+    ],
+    "descriptionSnippet": "We are looking to hire ambitious entrepreneurs to start and scale their own startups. We are serial entrepreneurs, for example Paul Müller (founder Adjust, €1.2B exit) and Petter M...",
+    "fullDescription": "We are looking to hire ambitious entrepreneurs to start and scale their own startups. We are serial entrepreneurs, for example Paul Müller (founder Adjust, €1.2B exit) and Petter Made (founder SumUp, €8B) who are eager to support outlier personalities and serial entrepreneurs to build €1B+ companies. Our offer: A salary while you build your startup as you will directly be employed by us. Alternatively, you can opt for up to €500k in funding. 1:1 sparring with unicorn founders on a weekly basis Community : Access to the top 0.1% of founders, peers and investors Team building : Hiring top notch talent supported through our network (over 50,000 professionals) Distribution : Support in reaching ",
+    "responsibilities": [
+      "Own backlog prioritization, user story drafting, and sprint rituals",
+      "Align stakeholder expectations with engineering roadmaps",
+      "Analyze usage drop-offs to improve retention and customer satisfaction"
+    ],
+    "requirements": [
+      "3+ years managing software products in an agile environment",
+      "Fluency in analytics, experimentation, and user experience design",
+      "Excellent cross-team communication and problem-solving skills"
+    ],
+    "keySkills": [
+      "Product Management",
+      "Agile",
+      "User Research",
+      "Metrics",
+      "Stakeholder Alignment"
+    ],
+    "isFeatured": false,
+    "isUrgent": false,
+    "applicantCount": 11
+  },
+  {
+    "id": "job-4b5ca8f3",
+    "title": "Mobility Co-Founder / Head of Product (100 % remote) (m/f/d)",
+    "company": "Ewor",
+    "companyInitials": "EW",
+    "companyColor": "#0891B2",
+    "roleCategory": "Product Lead / Director",
+    "shortRoleType": "Lead",
+    "experience": "3-6 yrs",
+    "experienceLevel": "2-5 yrs",
+    "location": "Coventry",
+    "city": "Coventry",
+    "workType": "Remote",
+    "source": "Indeed",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/ewor/mobility-co-founder-head-of-product-100-remote-coventry-296938",
+    "datePosted": "2026-12-18",
+    "relativeDate": "Today",
+    "salary": "Competitive",
+    "tags": [
+      "EWOR"
+    ],
+    "descriptionSnippet": "We are looking to hire ambitious entrepreneurs to start and scale their own startups. We are serial entrepreneurs, for example Paul Müller (founder Adjust, €1.2B exit) and Petter M...",
+    "fullDescription": "We are looking to hire ambitious entrepreneurs to start and scale their own startups. We are serial entrepreneurs, for example Paul Müller (founder Adjust, €1.2B exit) and Petter Made (founder SumUp, €8B) who are eager to support outlier personalities and serial entrepreneurs to build €1B+ companies. Our offer: A salary while you build your startup as you will directly be employed by us. Alternatively, you can opt for up to €500k in funding. 1:1 sparring with unicorn founders on a weekly basis Community : Access to the top 0.1% of founders, peers and investors Team building : Hiring top notch talent supported through our network (over 50,000 professionals) Distribution : Support in reaching ",
+    "responsibilities": [
+      "Own backlog prioritization, user story drafting, and sprint rituals",
+      "Align stakeholder expectations with engineering roadmaps",
+      "Analyze usage drop-offs to improve retention and customer satisfaction"
+    ],
+    "requirements": [
+      "3+ years managing software products in an agile environment",
+      "Fluency in analytics, experimentation, and user experience design",
+      "Excellent cross-team communication and problem-solving skills"
+    ],
+    "keySkills": [
+      "Product Management",
+      "Agile",
+      "User Research",
+      "Metrics",
+      "Stakeholder Alignment"
+    ],
+    "isFeatured": false,
+    "isUrgent": false,
+    "applicantCount": 48
+  },
+  {
+    "id": "job-24ba263d",
+    "title": "HealthTech Co-Founder / Head of Product (100 % remote) (m/f/d)",
+    "company": "Ewor",
+    "companyInitials": "EW",
+    "companyColor": "#16A34A",
+    "roleCategory": "Product Lead / Director",
+    "shortRoleType": "Lead",
+    "experience": "3-6 yrs",
+    "experienceLevel": "2-5 yrs",
+    "location": "Montpellier",
+    "city": "Montpellier",
+    "workType": "Remote",
+    "source": "Indeed",
+    "url": "https://www.arbeitnow.fr/jobs/companies/ewor/healthtech-co-founder-head-of-product-100-remote-montpellier-324729",
+    "datePosted": "2026-12-18",
+    "relativeDate": "Today",
+    "salary": "Competitive",
+    "tags": [
+      "EWOR"
+    ],
+    "descriptionSnippet": "We are looking to hire ambitious entrepreneurs to start and scale their own startups. We are serial entrepreneurs, for example Paul Müller (founder Adjust, €1.2B exit) and Petter M...",
+    "fullDescription": "We are looking to hire ambitious entrepreneurs to start and scale their own startups. We are serial entrepreneurs, for example Paul Müller (founder Adjust, €1.2B exit) and Petter Made (founder SumUp, €8B) who are eager to support outlier personalities and serial entrepreneurs to build €1B+ companies. Our offer: A salary while you build your startup as you will directly be employed by us. Alternatively, you can opt for up to €500k in funding. 1:1 sparring with unicorn founders on a weekly basis Community : Access to the top 0.1% of founders, peers and investors Team building : Hiring top notch talent supported through our network (over 50,000 professionals) Distribution : Support in reaching ",
+    "responsibilities": [
+      "Own backlog prioritization, user story drafting, and sprint rituals",
+      "Align stakeholder expectations with engineering roadmaps",
+      "Analyze usage drop-offs to improve retention and customer satisfaction"
+    ],
+    "requirements": [
+      "3+ years managing software products in an agile environment",
+      "Fluency in analytics, experimentation, and user experience design",
+      "Excellent cross-team communication and problem-solving skills"
+    ],
+    "keySkills": [
+      "Product Management",
+      "Agile",
+      "User Research",
+      "Metrics",
+      "Stakeholder Alignment"
+    ],
+    "isFeatured": false,
+    "isUrgent": false,
+    "applicantCount": 13
+  },
+  {
+    "id": "job-4346dc20",
+    "title": "Director of Product Development & Strategy",
+    "company": "hellofresh",
+    "companyInitials": "HE",
+    "companyColor": "#E11D48",
+    "roleCategory": "Product Lead / Director",
+    "shortRoleType": "Lead",
+    "experience": "3-6 yrs",
+    "experienceLevel": "2-5 yrs",
+    "location": "Sydney, Australia",
+    "city": "Sydney",
+    "workType": "On-site",
+    "source": "Indeed",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/hellofresh/director-of-product-development-strategy-sydney-australia-430923",
+    "datePosted": "2026-12-18",
+    "relativeDate": "Today",
+    "salary": "Competitive",
+    "tags": [
+      "Product Development"
+    ],
+    "descriptionSnippet": "About the role: What's in the Box You'll set the long-term product vision and commercial strategy for Youfoodz, our ready-to-heat brand, and sit on the Senior Leadership Team as a...",
+    "fullDescription": "About the role: What's in the Box You'll set the long-term product vision and commercial strategy for Youfoodz, our ready-to-heat brand, and sit on the Senior Leadership Team as a key adviser to the General Manager. You'll decide where we compete, how we differentiate, and where we invest, turning customer insight, market intelligence and food innovation into a multi-year product roadmap. You'll own the product P L and lead a team spanning Product, Culinary, Menu Planning, Nutrition, Product Excellence and Product Analytics. You'll also represent Product in HelloFresh Group's strategic planning, shaping how the proposition grows across existing and emerging channels. What you'll do: The Reci",
+    "responsibilities": [
+      "Own backlog prioritization, user story drafting, and sprint rituals",
+      "Align stakeholder expectations with engineering roadmaps",
+      "Analyze usage drop-offs to improve retention and customer satisfaction"
+    ],
+    "requirements": [
+      "3+ years managing software products in an agile environment",
+      "Fluency in analytics, experimentation, and user experience design",
+      "Excellent cross-team communication and problem-solving skills"
+    ],
+    "keySkills": [
+      "Product Management",
+      "Agile",
+      "User Research",
+      "Metrics",
+      "Stakeholder Alignment"
+    ],
+    "isFeatured": false,
+    "isUrgent": false,
+    "applicantCount": 37
+  },
+  {
+    "id": "job-4217a937",
+    "title": "MedTech Co-Founder / Head of Product (100 % remote) (m/f/d)",
+    "company": "Ewor",
+    "companyInitials": "EW",
+    "companyColor": "#9333EA",
+    "roleCategory": "Product Lead / Director",
+    "shortRoleType": "Lead",
+    "experience": "3-6 yrs",
+    "experienceLevel": "2-5 yrs",
+    "location": "Lyon",
+    "city": "Lyon",
+    "workType": "Remote",
+    "source": "Indeed",
+    "url": "https://www.arbeitnow.fr/jobs/companies/ewor/medtech-co-founder-head-of-product-100-remote-lyon-266834",
+    "datePosted": "2026-12-18",
+    "relativeDate": "Today",
+    "salary": "Competitive",
+    "tags": [
+      "EWOR"
+    ],
+    "descriptionSnippet": "We are looking to hire ambitious entrepreneurs to start and scale their own startups. We are serial entrepreneurs, for example Paul Müller (founder Adjust, €1.2B exit) and Petter M...",
+    "fullDescription": "We are looking to hire ambitious entrepreneurs to start and scale their own startups. We are serial entrepreneurs, for example Paul Müller (founder Adjust, €1.2B exit) and Petter Made (founder SumUp, €8B) who are eager to support outlier personalities and serial entrepreneurs to build €1B+ companies. Our offer: A salary while you build your startup as you will directly be employed by us. Alternatively, you can opt for up to €500k in funding. 1:1 sparring with unicorn founders on a weekly basis Community : Access to the top 0.1% of founders, peers and investors Team building : Hiring top notch talent supported through our network (over 50,000 professionals) Distribution : Support in reaching ",
+    "responsibilities": [
+      "Own backlog prioritization, user story drafting, and sprint rituals",
+      "Align stakeholder expectations with engineering roadmaps",
+      "Analyze usage drop-offs to improve retention and customer satisfaction"
+    ],
+    "requirements": [
+      "3+ years managing software products in an agile environment",
+      "Fluency in analytics, experimentation, and user experience design",
+      "Excellent cross-team communication and problem-solving skills"
+    ],
+    "keySkills": [
+      "Product Management",
+      "Agile",
+      "User Research",
+      "Metrics",
+      "Stakeholder Alignment"
+    ],
+    "isFeatured": false,
+    "isUrgent": false,
+    "applicantCount": 46
+  },
+  {
+    "id": "job-48922bc4",
+    "title": "B2B Co-Founder / Head of Product (100 % remote) (m/f/d)",
+    "company": "Ewor",
+    "companyInitials": "EW",
+    "companyColor": "#0891B2",
+    "roleCategory": "Product Lead / Director",
+    "shortRoleType": "Lead",
+    "experience": "3-6 yrs",
+    "experienceLevel": "2-5 yrs",
+    "location": "Nantes",
+    "city": "Nantes",
+    "workType": "Remote",
+    "source": "Indeed",
+    "url": "https://www.arbeitnow.fr/jobs/companies/ewor/b2b-co-founder-head-of-product-100-remote-nantes-60889",
+    "datePosted": "2026-12-18",
+    "relativeDate": "Today",
+    "salary": "Competitive",
+    "tags": [
+      "EWOR"
+    ],
+    "descriptionSnippet": "We are looking to hire ambitious entrepreneurs to start and scale their own startups. We are serial entrepreneurs, for example Paul Müller (founder Adjust, €1.2B exit) and Petter M...",
+    "fullDescription": "We are looking to hire ambitious entrepreneurs to start and scale their own startups. We are serial entrepreneurs, for example Paul Müller (founder Adjust, €1.2B exit) and Petter Made (founder SumUp, €8B) who are eager to support outlier personalities and serial entrepreneurs to build €1B+ companies. Our offer: A salary while you build your startup as you will directly be employed by us. Alternatively, you can opt for up to €500k in funding. 1:1 sparring with unicorn founders on a weekly basis Community : Access to the top 0.1% of founders, peers and investors Team building : Hiring top notch talent supported through our network (over 50,000 professionals) Distribution : Support in reaching ",
+    "responsibilities": [
+      "Own backlog prioritization, user story drafting, and sprint rituals",
+      "Align stakeholder expectations with engineering roadmaps",
+      "Analyze usage drop-offs to improve retention and customer satisfaction"
+    ],
+    "requirements": [
+      "3+ years managing software products in an agile environment",
+      "Fluency in analytics, experimentation, and user experience design",
+      "Excellent cross-team communication and problem-solving skills"
+    ],
+    "keySkills": [
+      "Product Management",
+      "Agile",
+      "User Research",
+      "Metrics",
+      "Stakeholder Alignment"
+    ],
+    "isFeatured": false,
+    "isUrgent": false,
+    "applicantCount": 38
+  },
+  {
+    "id": "job-b8087334",
+    "title": "AI Infrastructure Co-Founder / Head of Product (100 % remote) (m/f/d)",
+    "company": "Ewor",
+    "companyInitials": "EW",
+    "companyColor": "#475569",
+    "roleCategory": "Technical Product Manager",
+    "shortRoleType": "TPM",
+    "experience": "3-6 yrs",
+    "experienceLevel": "2-5 yrs",
+    "location": "Reims",
+    "city": "Reims",
+    "workType": "Remote",
+    "source": "Indeed",
+    "url": "https://www.arbeitnow.fr/jobs/companies/ewor/ai-infrastructure-co-founder-head-of-product-100-remote-reims-142813",
+    "datePosted": "2026-12-18",
+    "relativeDate": "Today",
+    "salary": "Competitive",
+    "tags": [
+      "EWOR"
+    ],
+    "descriptionSnippet": "We are looking to hire ambitious entrepreneurs to start and scale their own startups. We are serial entrepreneurs, for example Paul Müller (founder Adjust, €1.2B exit) and Petter M...",
+    "fullDescription": "We are looking to hire ambitious entrepreneurs to start and scale their own startups. We are serial entrepreneurs, for example Paul Müller (founder Adjust, €1.2B exit) and Petter Made (founder SumUp, €8B) who are eager to support outlier personalities and serial entrepreneurs to build €1B+ companies. Our offer: A salary while you build your startup as you will directly be employed by us. Alternatively, you can opt for up to €500k in funding. 1:1 sparring with unicorn founders on a weekly basis Community : Access to the top 0.1% of founders, peers and investors Team building : Hiring top notch talent supported through our network (over 50,000 professionals) Distribution : Support in reaching ",
+    "responsibilities": [
+      "Own backlog prioritization, user story drafting, and sprint rituals",
+      "Align stakeholder expectations with engineering roadmaps",
+      "Analyze usage drop-offs to improve retention and customer satisfaction"
+    ],
+    "requirements": [
+      "3+ years managing software products in an agile environment",
+      "Fluency in analytics, experimentation, and user experience design",
+      "Excellent cross-team communication and problem-solving skills"
+    ],
+    "keySkills": [
+      "Product Management",
+      "Agile",
+      "User Research",
+      "Metrics",
+      "Stakeholder Alignment"
+    ],
+    "isFeatured": false,
+    "isUrgent": false,
+    "applicantCount": 49
+  },
+  {
+    "id": "job-16679ce5",
+    "title": "Lead / Senior Product Manager - H/F",
+    "company": "Hubvisory",
+    "companyInitials": "HU",
+    "companyColor": "#0D9488",
+    "roleCategory": "Senior Product Manager",
+    "shortRoleType": "SPM",
+    "experience": "3-6 yrs",
+    "experienceLevel": "2-5 yrs",
+    "location": "Paris, Île-de-France, France",
+    "city": "Paris",
+    "workType": "On-site",
+    "source": "Indeed",
+    "url": "https://www.arbeitnow.fr/jobs/companies/hubvisory/lead-senior-product-manager-h-f-paris-90270",
+    "datePosted": "2026-12-18",
+    "relativeDate": "Today",
+    "salary": "Competitive",
+    "tags": [
+      "Product Excellence"
+    ],
+    "descriptionSnippet": "Tu as déjà été Head of Product, ou tu en as fait le job sans le titre ? On aimerait te parler. 👋 Chez Hubvisory, le Lead PM intervient chez nos clients grands comptes quand il faut...",
+    "fullDescription": "Tu as déjà été Head of Product, ou tu en as fait le job sans le titre ? On aimerait te parler. 👋 Chez Hubvisory, le Lead PM intervient chez nos clients grands comptes quand il faut plus qu’un bon PM : quelqu’un capable de reprendre une organisation produit en main, de remettre de la clarté dans la roadmap et de faire monter l’équipe en compétences. 🎯 Concrètement, tu vas : Prendre des missions de Lead PM ou de Head of Product par intérim, avec des directions qui attendent des arbitrages clairs Coacher les PM et PO de tes clients, sur leurs vrais sujets, pas en salle de formation Revoir la façon dont une organisation fait du produit : process, rituels, operating model, Product Ops Parler budg",
+    "responsibilities": [
+      "Own backlog prioritization, user story drafting, and sprint rituals",
+      "Align stakeholder expectations with engineering roadmaps",
+      "Analyze usage drop-offs to improve retention and customer satisfaction"
+    ],
+    "requirements": [
+      "3+ years managing software products in an agile environment",
+      "Fluency in analytics, experimentation, and user experience design",
+      "Excellent cross-team communication and problem-solving skills"
+    ],
+    "keySkills": [
+      "Product Management",
+      "Agile",
+      "User Research",
+      "Metrics",
+      "Stakeholder Alignment"
+    ],
+    "isFeatured": false,
+    "isUrgent": false,
+    "applicantCount": 43
+  },
+  {
+    "id": "job-c9765f0f",
+    "title": "Product Manager - H/F",
+    "company": "Hubvisory",
+    "companyInitials": "HU",
+    "companyColor": "#475569",
+    "roleCategory": "Product Manager",
+    "shortRoleType": "PM",
+    "experience": "3-6 yrs",
+    "experienceLevel": "2-5 yrs",
+    "location": "Paris, Île-de-France, France",
+    "city": "Paris",
+    "workType": "On-site",
+    "source": "Indeed",
+    "url": "https://www.arbeitnow.fr/jobs/companies/hubvisory/product-manager-h-f-paris-264546",
+    "datePosted": "2026-12-18",
+    "relativeDate": "Today",
+    "salary": "Competitive",
+    "tags": [
+      "Product Excellence"
+    ],
+    "descriptionSnippet": "Chez Hubvisory, on confie de vrais produits à nos PM. 👋 Tu rejoins l’équipe produit d’un de nos clients grands comptes, et c’est toi qui as la main sur ton produit. D’une mission à...",
+    "fullDescription": "Chez Hubvisory, on confie de vrais produits à nos PM. 👋 Tu rejoins l’équipe produit d’un de nos clients grands comptes, et c’est toi qui as la main sur ton produit. D’une mission à l’autre, tu changes d’univers : retail, luxe, banque, secteur public. Peu de postes te font voir autant de contextes en si peu de temps. 🎯 Tes missions Discovery : tu vas voir les utilisateurs, tu mènes les entretiens et tu valides tes hypothèses avant de lancer quoi que ce soit en dev Conception : tu construis les solutions avec les designers, du prototype jusqu’aux tests utilisateurs Delivery : tu tiens le backlog et la roadmap et tu arbitres les priorités. Le client t’écoute parce que tu arrives avec des argume",
+    "responsibilities": [
+      "Own backlog prioritization, user story drafting, and sprint rituals",
+      "Align stakeholder expectations with engineering roadmaps",
+      "Analyze usage drop-offs to improve retention and customer satisfaction"
+    ],
+    "requirements": [
+      "3+ years managing software products in an agile environment",
+      "Fluency in analytics, experimentation, and user experience design",
+      "Excellent cross-team communication and problem-solving skills"
+    ],
+    "keySkills": [
+      "Product Management",
+      "Agile",
+      "User Research",
+      "Metrics",
+      "Stakeholder Alignment"
+    ],
+    "isFeatured": false,
+    "isUrgent": false,
+    "applicantCount": 16
+  },
+  {
+    "id": "job-482cf74a",
+    "title": "Product Owner Software",
+    "company": "Smart Impulse",
+    "companyInitials": "SM",
+    "companyColor": "#4F46E5",
+    "roleCategory": "Product Owner",
+    "shortRoleType": "PO",
+    "experience": "3-6 yrs",
+    "experienceLevel": "2-5 yrs",
+    "location": "Paris",
+    "city": "Paris",
+    "workType": "On-site",
+    "source": "Indeed",
+    "url": "https://www.arbeitnow.fr/jobs/companies/smart-impulse/product-owner-software-paris-288723",
+    "datePosted": "2026-12-18",
+    "relativeDate": "Today",
+    "salary": "Competitive",
+    "tags": [
+      "Product Management"
+    ],
+    "descriptionSnippet": "QUI SOMMES-NOUS ? Smart Impulse est née en 2011 d'un projet de fin d'études devenu une aventure entrepreneuriale à impact. Fondée par Charles et Henri, l'entreprise s'est donné une...",
+    "fullDescription": "QUI SOMMES-NOUS ? Smart Impulse est née en 2011 d'un projet de fin d'études devenu une aventure entrepreneuriale à impact. Fondée par Charles et Henri, l'entreprise s'est donné une mission ambitieuse : révolutionner la gestion de l'énergie dans les bâtiments. Nous concevons et développons le Smart X, un compteur électrique nouvelle génération - déployable en moins d'une heure, sans outil ni coupure - qui identifie, depuis un seul point de mesure, la consommation de chaque type d'équipement (éclairage, chauffage, informatique, ventilation…) grâce à nos algorithmes brevetés de Non Intrusive Load Monitoring (NILM). Ces données permettent aux gestionnaires de bâtiments tertiaires de cibler des l",
+    "responsibilities": [
+      "Own backlog prioritization, user story drafting, and sprint rituals",
+      "Align stakeholder expectations with engineering roadmaps",
+      "Analyze usage drop-offs to improve retention and customer satisfaction"
+    ],
+    "requirements": [
+      "3+ years managing software products in an agile environment",
+      "Fluency in analytics, experimentation, and user experience design",
+      "Excellent cross-team communication and problem-solving skills"
+    ],
+    "keySkills": [
+      "Product Management",
+      "Agile",
+      "User Research",
+      "Metrics",
+      "Stakeholder Alignment"
+    ],
+    "isFeatured": false,
+    "isUrgent": false,
+    "applicantCount": 33
+  },
+  {
+    "id": "job-d7c62f74",
+    "title": "Head of Industrial Product Security (a)",
+    "company": "cyberunity AG",
+    "companyInitials": "CY",
+    "companyColor": "#9333EA",
+    "roleCategory": "Product Lead / Director",
+    "shortRoleType": "Lead",
+    "experience": "3-6 yrs",
+    "experienceLevel": "2-5 yrs",
+    "location": "Zürich",
+    "city": "Zürich",
+    "workType": "Remote",
+    "source": "Indeed",
+    "url": "https://www.arbeitnow.ch/jobs/companies/cyberunity-ag/head-of-product-security-a-zurich-276757",
+    "datePosted": "2026-12-18",
+    "relativeDate": "Today",
+    "salary": "Competitive",
+    "tags": [
+      "Remote",
+      "IT Security"
+    ],
+    "descriptionSnippet": "KNOW YOUR TALENTS. Your future employer is an internationally active industrial group with several independent business divisions, tens of thousands of employees and production sit...",
+    "fullDescription": "KNOW YOUR TALENTS. Your future employer is an internationally active industrial group with several independent business divisions, tens of thousands of employees and production sites on several continents. Its products are complex, long-lived machines and systems that are increasingly connected: embedded electronics, firmware, telematics and digital services around the physical product. With the EU Cyber Resilience Act on the horizon, product security moves from an engineering topic to a board-level obligation. The group is building a central product security function for this, and you will lead it: setting the direction for all divisions, close to engineering and firmly anchored in corporat",
+    "responsibilities": [
+      "Own backlog prioritization, user story drafting, and sprint rituals",
+      "Align stakeholder expectations with engineering roadmaps",
+      "Analyze usage drop-offs to improve retention and customer satisfaction"
+    ],
+    "requirements": [
+      "3+ years managing software products in an agile environment",
+      "Fluency in analytics, experimentation, and user experience design",
+      "Excellent cross-team communication and problem-solving skills"
+    ],
+    "keySkills": [
+      "Product Management",
+      "Agile",
+      "User Research",
+      "Metrics",
+      "Stakeholder Alignment"
+    ],
+    "isFeatured": false,
+    "isUrgent": false,
+    "applicantCount": 38
+  },
+  {
+    "id": "job-25d1d4e4",
+    "title": "Senior Product Manager",
+    "company": "Finom",
+    "companyInitials": "FI",
+    "companyColor": "#E11D48",
+    "roleCategory": "Senior Product Manager",
+    "shortRoleType": "SPM",
+    "experience": "3-6 yrs",
+    "experienceLevel": "2-5 yrs",
+    "location": "",
+    "city": "Remote",
+    "workType": "On-site",
+    "source": "Indeed",
+    "url": "https://www.arbeitnow.nl/jobs/companies/finom/senior-product-manager-107674",
+    "datePosted": "2026-12-18",
+    "relativeDate": "Today",
+    "salary": "Competitive",
+    "tags": [
+      "Product"
+    ],
+    "descriptionSnippet": "About Finom Finom is a European tech startup headquartered in Amsterdam, and we’re on a journey towards revolutionizing the financial landscape for entrepreneurs worldwide. Our mis...",
+    "fullDescription": "About Finom Finom is a European tech startup headquartered in Amsterdam, and we’re on a journey towards revolutionizing the financial landscape for entrepreneurs worldwide. Our mission is to develop an all-in-one financial B2B solution that integrates banking functions, accounting, financial management, and invoicing into a seamless, mobile-first platform. We recently closed a €115 million Series C equity round (around $133 million), bringing our total funding to approximately $346 million. This significant investment follows a $105 million growth funding round from General Catalyst, a long-term backer since 2021 known for supporting companies like Airbnb, HubSpot, KAYAK, and Stripe. Finom's",
+    "responsibilities": [
+      "Own backlog prioritization, user story drafting, and sprint rituals",
+      "Align stakeholder expectations with engineering roadmaps",
+      "Analyze usage drop-offs to improve retention and customer satisfaction"
+    ],
+    "requirements": [
+      "3+ years managing software products in an agile environment",
+      "Fluency in analytics, experimentation, and user experience design",
+      "Excellent cross-team communication and problem-solving skills"
+    ],
+    "keySkills": [
+      "Product Management",
+      "Agile",
+      "User Research",
+      "Metrics",
+      "Stakeholder Alignment"
+    ],
+    "isFeatured": false,
+    "isUrgent": false,
+    "applicantCount": 49
+  },
+  {
+    "id": "job-f0938116",
+    "title": "Lead Product Manager, Fan Experience",
+    "company": "SeatGeek",
+    "companyInitials": "SE",
+    "companyColor": "#0D9488",
+    "companyLogoUrl": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/06/72d8f3a6-221.jpeg",
+    "roleCategory": "Product Lead / Director",
+    "shortRoleType": "Lead",
+    "experience": "5-8 yrs",
+    "experienceLevel": "5-8 yrs",
+    "location": "USA",
+    "city": "Remote",
+    "workType": "Remote",
+    "source": "LinkedIn",
+    "url": "https://jobicy.com/jobs/169788-lead-product-manager-fan-experience-2",
+    "datePosted": "2026-12-18",
+    "relativeDate": "Today",
+    "salary": "$110k - $160k",
+    "tags": [
+      "Product Management",
+      "Remote",
+      "SaaS",
+      "Strategy"
+    ],
+    "descriptionSnippet": "SeatGeek believes live events are powerful experiences that unite humans. With our technological savvy and fan-first attitude we’re simplifying and modernizing the ticketing indust...",
+    "fullDescription": "SeatGeek believes live events are powerful experiences that unite humans. With our technological savvy and fan-first attitude we’re simplifying and modernizing the ticketing industry. By catering to both fans and rightsholders, we're powering a new, open entertainment ecosystem where fans have effortless access to experiences, and venues have seamless access to their audiences. Because everyone should expect more from ticketing. Most fans don't start their ticket search on SeatGeek. They start with a conversation with ChatGPT, a Google search, an Instagram ad, a team's website, an email, or a link from a friend. What happens in the first few seconds after they land decides whether they find ",
+    "responsibilities": [
+      "Drive product execution from discovery through delivery and GTM launch",
+      "Partner closely with cross-functional pods of engineers and designers",
+      "Track product health metrics and synthesize customer feedback"
+    ],
+    "requirements": [
+      "2+ years experience in technical or growth product management",
+      "Strong first-principles reasoning and quantitative analytical skills",
+      "Proven success shipping B2B SaaS or consumer features"
+    ],
+    "keySkills": [
+      "Product Strategy",
+      "Telemetry",
+      "Agile",
+      "PRD Writing",
+      "GTM"
+    ],
+    "isFeatured": true,
+    "isUrgent": false,
+    "applicantCount": 58
   },
   {
     "id": "job-6900691e",
@@ -13585,7 +14250,7 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 54
+    "applicantCount": 116
   },
   {
     "id": "job-d4ff3cdd",
@@ -13633,7 +14298,7 @@
     ],
     "isFeatured": true,
     "isUrgent": false,
-    "applicantCount": 135
+    "applicantCount": 33
   },
   {
     "id": "job-e88c8870",
@@ -13680,7 +14345,7 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 107
+    "applicantCount": 42
   },
   {
     "id": "job-cbfe9db0",
@@ -13727,7 +14392,7 @@
     ],
     "isFeatured": true,
     "isUrgent": false,
-    "applicantCount": 113
+    "applicantCount": 26
   },
   {
     "id": "job-4f377857",
@@ -13774,7 +14439,7 @@
     ],
     "isFeatured": false,
     "isUrgent": true,
-    "applicantCount": 128
+    "applicantCount": 113
   },
   {
     "id": "job-e7f705b2",
@@ -13821,7 +14486,7 @@
     ],
     "isFeatured": false,
     "isUrgent": true,
-    "applicantCount": 70
+    "applicantCount": 28
   },
   {
     "id": "job-536d5b70",
@@ -13868,7 +14533,7 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 132
+    "applicantCount": 56
   },
   {
     "id": "job-3de21b74",
@@ -13916,7 +14581,7 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 102
+    "applicantCount": 138
   },
   {
     "id": "job-71b7bdec",
@@ -13963,7 +14628,7 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 76
+    "applicantCount": 80
   },
   {
     "id": "job-4ba53d5a",
@@ -14011,7 +14676,7 @@
     ],
     "isFeatured": true,
     "isUrgent": false,
-    "applicantCount": 124
+    "applicantCount": 45
   },
   {
     "id": "job-f6d5c00f",
@@ -14058,7 +14723,7 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 120
+    "applicantCount": 31
   },
   {
     "id": "job-1f9f933b",
@@ -14106,7 +14771,7 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 66
+    "applicantCount": 31
   },
   {
     "id": "job-bc11a2f9",
@@ -14154,7 +14819,7 @@
     ],
     "isFeatured": true,
     "isUrgent": false,
-    "applicantCount": 89
+    "applicantCount": 131
   },
   {
     "id": "job-434597e6",
@@ -14202,7 +14867,7 @@
     ],
     "isFeatured": true,
     "isUrgent": false,
-    "applicantCount": 46
+    "applicantCount": 26
   },
   {
     "id": "job-20c875b1",
@@ -14250,7 +14915,7 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 135
+    "applicantCount": 136
   },
   {
     "id": "job-d64f31ec",
@@ -14297,7 +14962,7 @@
     ],
     "isFeatured": true,
     "isUrgent": false,
-    "applicantCount": 111
+    "applicantCount": 61
   },
   {
     "id": "job-7177876b",
@@ -14344,7 +15009,7 @@
     ],
     "isFeatured": false,
     "isUrgent": true,
-    "applicantCount": 37
+    "applicantCount": 66
   },
   {
     "id": "job-c99f67eb",
@@ -14392,7 +15057,7 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 73
+    "applicantCount": 135
   },
   {
     "id": "job-92ecbbb9",
@@ -14440,7 +15105,7 @@
     ],
     "isFeatured": false,
     "isUrgent": true,
-    "applicantCount": 130
+    "applicantCount": 52
   },
   {
     "id": "job-6d731b42",
@@ -14488,7 +15153,7 @@
     ],
     "isFeatured": false,
     "isUrgent": true,
-    "applicantCount": 54
+    "applicantCount": 30
   },
   {
     "id": "job-846970a0",
@@ -14536,7 +15201,7 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 66
+    "applicantCount": 99
   },
   {
     "id": "job-05d354a5",
@@ -14583,7 +15248,7 @@
     ],
     "isFeatured": false,
     "isUrgent": true,
-    "applicantCount": 26
+    "applicantCount": 92
   },
   {
     "id": "job-6bfb895a",
@@ -14631,7 +15296,7 @@
     ],
     "isFeatured": true,
     "isUrgent": false,
-    "applicantCount": 115
+    "applicantCount": 57
   },
   {
     "id": "job-701aef85",
@@ -14679,6 +15344,6 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 25
+    "applicantCount": 136
   }
 ]
