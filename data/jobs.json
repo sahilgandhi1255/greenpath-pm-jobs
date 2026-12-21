@@ -8889,7 +8889,7 @@
     "title": "Senior Product Manager",
     "company": "Cosuno",
     "companyInitials": "CO",
-    "companyColor": "#475569",
+    "companyColor": "#059669",
     "roleCategory": "Senior Product Manager",
     "shortRoleType": "SPM",
     "experience": "3-6 yrs",
@@ -8926,14 +8926,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 21
+    "applicantCount": 33
   },
   {
     "id": "job-52093054",
     "title": "Product Manager",
     "company": "Lupa Pets",
     "companyInitials": "LU",
-    "companyColor": "#4F46E5",
+    "companyColor": "#0891B2",
     "roleCategory": "Product Manager",
     "shortRoleType": "PM",
     "experience": "3-6 yrs",
@@ -8970,14 +8970,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 25
+    "applicantCount": 42
   },
   {
     "id": "job-bd117221",
     "title": "Product Manager",
     "company": "Asg",
     "companyInitials": "AS",
-    "companyColor": "#D97706",
+    "companyColor": "#059669",
     "roleCategory": "Product Manager",
     "shortRoleType": "PM",
     "experience": "3-6 yrs",
@@ -9014,14 +9014,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 16
+    "applicantCount": 14
   },
   {
     "id": "job-62ab3eb6",
     "title": "Director, Product Management",
     "company": "Shipstationglobal",
     "companyInitials": "SH",
-    "companyColor": "#475569",
+    "companyColor": "#0891B2",
     "roleCategory": "Product Lead / Director",
     "shortRoleType": "Lead",
     "experience": "3-6 yrs",
@@ -9058,14 +9058,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 41
+    "applicantCount": 12
   },
   {
     "id": "job-732c6aac",
     "title": "Lead Product Engineer - Electronic Control Systems",
     "company": "OnTarget Communications",
     "companyInitials": "ON",
-    "companyColor": "#E11D48",
+    "companyColor": "#D97706",
     "roleCategory": "Product Lead / Director",
     "shortRoleType": "Lead",
     "experience": "3-6 yrs",
@@ -9100,14 +9100,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 43
+    "applicantCount": 37
   },
   {
     "id": "job-33ac9feb",
     "title": "Senior Product Manager - CDI Paris - Theodo",
     "company": "Theodo",
     "companyInitials": "TH",
-    "companyColor": "#9333EA",
+    "companyColor": "#D97706",
     "roleCategory": "Senior Product Manager",
     "shortRoleType": "SPM",
     "experience": "3-6 yrs",
@@ -9144,14 +9144,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 50
+    "applicantCount": 38
   },
   {
     "id": "job-186fb942",
     "title": "Product Manager Secteur Public - CDI Paris - Theodo GovTech",
     "company": "Theodo",
     "companyInitials": "TH",
-    "companyColor": "#2563EB",
+    "companyColor": "#CA8A04",
     "roleCategory": "Product Manager",
     "shortRoleType": "PM",
     "experience": "3-6 yrs",
@@ -9195,7 +9195,7 @@
     "title": "Product Manager AI - CDI Paris - Theodo",
     "company": "Theodo",
     "companyInitials": "TH",
-    "companyColor": "#059669",
+    "companyColor": "#2563EB",
     "roleCategory": "AI & Growth PM",
     "shortRoleType": "AI PM",
     "experience": "3-6 yrs",
@@ -9232,14 +9232,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 43
+    "applicantCount": 18
   },
   {
     "id": "job-3efc6d1f",
     "title": "Product Manager - CDI Paris - Theodo Media & Entertainment",
     "company": "Theodo",
     "companyInitials": "TH",
-    "companyColor": "#0D9488",
+    "companyColor": "#CA8A04",
     "roleCategory": "AI & Growth PM",
     "shortRoleType": "AI PM",
     "experience": "3-6 yrs",
@@ -9276,14 +9276,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 15
+    "applicantCount": 40
   },
   {
     "id": "job-376c6f32",
     "title": "Product Manager - CDI Paris - Theodo Healthcare",
     "company": "Theodo",
     "companyInitials": "TH",
-    "companyColor": "#4F46E5",
+    "companyColor": "#0D9488",
     "roleCategory": "Product Manager",
     "shortRoleType": "PM",
     "experience": "3-6 yrs",
@@ -9320,14 +9320,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 17
+    "applicantCount": 44
   },
   {
     "id": "job-8e179b6a",
     "title": "Product Manager - CDI Paris - Theodo Fintech",
     "company": "Theodo",
     "companyInitials": "TH",
-    "companyColor": "#9333EA",
+    "companyColor": "#7C3AED",
     "roleCategory": "Product Manager",
     "shortRoleType": "PM",
     "experience": "3-6 yrs",
@@ -9364,14 +9364,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 38
+    "applicantCount": 13
   },
   {
     "id": "job-e785fe32",
     "title": "Product Manager - CDI Paris - Theodo Data & IA",
     "company": "Theodo",
     "companyInitials": "TH",
-    "companyColor": "#0891B2",
+    "companyColor": "#CA8A04",
     "roleCategory": "Product Manager",
     "shortRoleType": "PM",
     "experience": "3-6 yrs",
@@ -9408,14 +9408,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 28
+    "applicantCount": 44
   },
   {
     "id": "job-d010bf25",
     "title": "Product Manager - CDI Paris - Theodo AI-Modernisation",
     "company": "Theodo",
     "companyInitials": "TH",
-    "companyColor": "#0284C7",
+    "companyColor": "#4F46E5",
     "roleCategory": "AI & Growth PM",
     "shortRoleType": "AI PM",
     "experience": "3-6 yrs",
@@ -9452,14 +9452,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 27
+    "applicantCount": 23
   },
   {
     "id": "job-1cd9b948",
     "title": "Product Manager - CDI Paris - Theodo",
     "company": "Theodo",
     "companyInitials": "TH",
-    "companyColor": "#4F46E5",
+    "companyColor": "#2563EB",
     "roleCategory": "Product Manager",
     "shortRoleType": "PM",
     "experience": "3-6 yrs",
@@ -9496,14 +9496,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 37
+    "applicantCount": 19
   },
   {
     "id": "job-024f2b5a",
     "title": "Product Manager",
     "company": "SkyCell AG",
     "companyInitials": "SK",
-    "companyColor": "#475569",
+    "companyColor": "#E11D48",
     "roleCategory": "Product Manager",
     "shortRoleType": "PM",
     "experience": "3-6 yrs",
@@ -9541,26 +9541,26 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 41
+    "applicantCount": 19
   },
   {
     "id": "job-6a9ad6f0",
     "title": "Senior Product Manager, Sovereign & Hybrid Deployments",
     "company": "planetlabs",
     "companyInitials": "PL",
-    "companyColor": "#CA8A04",
+    "companyColor": "#EA580C",
     "roleCategory": "Senior Product Manager",
     "shortRoleType": "SPM",
     "experience": "3-6 yrs",
     "experienceLevel": "2-5 yrs",
-    "location": "Berlin",
-    "city": "Berlin",
+    "location": "Haarlem",
+    "city": "Haarlem",
     "workType": "Hybrid",
     "source": "Indeed",
-    "url": "https://www.arbeitnow.com/jobs/companies/planetlabs/senior-product-manager-sovereign-hybrid-deployments-berlin-8379",
+    "url": "https://www.arbeitnow.nl/jobs/companies/planetlabs/senior-product-manager-sovereign-hybrid-deployments-haarlem-79481",
     "datePosted": "2026-12-21",
     "relativeDate": "Today",
-    "salary": "€80k - €120k",
+    "salary": "Competitive",
     "tags": [
       "Imagery & Data"
     ],
@@ -9585,14 +9585,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 32
+    "applicantCount": 26
   },
   {
     "id": "job-488a3ffc",
     "title": "Junior Product Manager – IT Fulfillment",
     "company": "Suitsupply",
     "companyInitials": "SU",
-    "companyColor": "#0284C7",
+    "companyColor": "#7C3AED",
     "roleCategory": "Associate Product Manager",
     "shortRoleType": "APM",
     "experience": "3-6 yrs",
@@ -9629,7 +9629,7 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 16
+    "applicantCount": 10
   },
   {
     "id": "job-9fdb6df4",
@@ -9641,14 +9641,14 @@
     "shortRoleType": "TPM",
     "experience": "3-6 yrs",
     "experienceLevel": "2-5 yrs",
-    "location": "Rennes, Ille-et-Vilaine",
-    "city": "Rennes",
+    "location": "Berlin, Berlin; München, Bavaria",
+    "city": "Berlin",
     "workType": "On-site",
     "source": "Indeed",
-    "url": "https://www.arbeitnow.fr/jobs/companies/idnow/product-owner-trust-services-eidas2-eudi-wallet-trust-platform-rennes-ille-et-vilaine-48030",
+    "url": "https://www.arbeitnow.com/jobs/companies/idnow/product-owner-trust-services-eidas2-eudi-wallet-trust-platform-berlin-berlin-munchen-bavaria-175003",
     "datePosted": "2026-12-21",
     "relativeDate": "Today",
-    "salary": "Competitive",
+    "salary": "€80k - €120k",
     "tags": [
       "Product"
     ],
@@ -9673,14 +9673,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 37
+    "applicantCount": 15
   },
   {
     "id": "job-6af2a08a",
     "title": "Senior Product Owner/ Forward Deployed Executive - AI Delivery",
     "company": "Provectus",
     "companyInitials": "PR",
-    "companyColor": "#EA580C",
+    "companyColor": "#475569",
     "roleCategory": "Senior Product Manager",
     "shortRoleType": "SPM",
     "experience": "3-6 yrs",
@@ -9717,14 +9717,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 11
+    "applicantCount": 19
   },
   {
     "id": "job-658bbddd",
     "title": "Product Manager* – Artificial Intelligence",
     "company": "capco",
     "companyInitials": "CA",
-    "companyColor": "#059669",
+    "companyColor": "#E11D48",
     "roleCategory": "Product Manager",
     "shortRoleType": "PM",
     "experience": "3-6 yrs",
@@ -9761,14 +9761,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 32
+    "applicantCount": 26
   },
   {
     "id": "job-098c8435",
     "title": "Product Manager – Autonomous Robots (m/f/d)",
     "company": "RobCo",
     "companyInitials": "RO",
-    "companyColor": "#EA580C",
+    "companyColor": "#475569",
     "roleCategory": "Product Manager",
     "shortRoleType": "PM",
     "experience": "3-6 yrs",
@@ -9805,14 +9805,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 31
+    "applicantCount": 49
   },
   {
     "id": "job-c254070b",
     "title": "Senior Product Manager – Back Office (f/m/d)",
     "company": "Zeal Network",
     "companyInitials": "ZE",
-    "companyColor": "#0891B2",
+    "companyColor": "#16A34A",
     "roleCategory": "Senior Product Manager",
     "shortRoleType": "SPM",
     "experience": "3-6 yrs",
@@ -9849,14 +9849,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 28
+    "applicantCount": 17
   },
   {
     "id": "job-64e33d6a",
     "title": "Product Manager Identity and Access Management (x/f/m)",
     "company": "Doctolib",
     "companyInitials": "DO",
-    "companyColor": "#DC2626",
+    "companyColor": "#D97706",
     "roleCategory": "Product Manager",
     "shortRoleType": "PM",
     "experience": "3-6 yrs",
@@ -9893,14 +9893,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 28
+    "applicantCount": 42
   },
   {
     "id": "job-ca64d944",
     "title": "Engineering Manager - Product Engineering",
     "company": "Legora",
     "companyInitials": "LE",
-    "companyColor": "#0284C7",
+    "companyColor": "#4F46E5",
     "roleCategory": "Product Manager",
     "shortRoleType": "PM",
     "experience": "3-6 yrs",
@@ -9937,14 +9937,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 18
+    "applicantCount": 37
   },
   {
     "id": "job-fba27052",
     "title": "Product manager, energy management",
     "company": "Watershed",
     "companyInitials": "WA",
-    "companyColor": "#059669",
+    "companyColor": "#0891B2",
     "roleCategory": "Product Manager",
     "shortRoleType": "PM",
     "experience": "3-6 yrs",
@@ -9981,14 +9981,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 15
+    "applicantCount": 37
   },
   {
     "id": "job-b0852875",
     "title": "Lead Product Manager - CDI Paris - Theodo RetailTech",
     "company": "Theodo",
     "companyInitials": "TH",
-    "companyColor": "#CA8A04",
+    "companyColor": "#E11D48",
     "roleCategory": "AI & Growth PM",
     "shortRoleType": "AI PM",
     "experience": "3-6 yrs",
@@ -10025,14 +10025,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 45
+    "applicantCount": 31
   },
   {
     "id": "job-43a6ff1f",
     "title": "Lead Product Manager - CDI Paris - Theodo Data & IA",
     "company": "Theodo",
     "companyInitials": "TH",
-    "companyColor": "#2563EB",
+    "companyColor": "#9333EA",
     "roleCategory": "Product Lead / Director",
     "shortRoleType": "Lead",
     "experience": "3-6 yrs",
@@ -10069,14 +10069,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 23
+    "applicantCount": 36
   },
   {
     "id": "job-83d8b444",
     "title": "Lead Product Manager - CDI Paris - Theodo AI-Modernization",
     "company": "Theodo",
     "companyInitials": "TH",
-    "companyColor": "#059669",
+    "companyColor": "#0D9488",
     "roleCategory": "AI & Growth PM",
     "shortRoleType": "AI PM",
     "experience": "3-6 yrs",
@@ -10113,14 +10113,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 47
+    "applicantCount": 28
   },
   {
     "id": "job-67713f67",
     "title": "Lead Product Manager - CDI Paris - Theodo",
     "company": "Theodo",
     "companyInitials": "TH",
-    "companyColor": "#059669",
+    "companyColor": "#9333EA",
     "roleCategory": "Product Lead / Director",
     "shortRoleType": "Lead",
     "experience": "3-6 yrs",
@@ -10157,14 +10157,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 43
+    "applicantCount": 20
   },
   {
     "id": "job-bcd628b5",
     "title": "Associate Product Manager - Stage de fin d'études Paris - Theodo Healthtech",
     "company": "Theodo",
     "companyInitials": "TH",
-    "companyColor": "#059669",
+    "companyColor": "#CA8A04",
     "roleCategory": "Associate Product Manager",
     "shortRoleType": "APM",
     "experience": "5-8 yrs",
@@ -10201,7 +10201,7 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 21
+    "applicantCount": 50
   },
   {
     "id": "job-d7c62f74",
@@ -10246,14 +10246,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 11
+    "applicantCount": 35
   },
   {
     "id": "job-7ab6f270",
     "title": "Lead Product Quality Engineer & Test Automation",
     "company": "Neuralconcept",
     "companyInitials": "NE",
-    "companyColor": "#475569",
+    "companyColor": "#0284C7",
     "roleCategory": "Product Lead / Director",
     "shortRoleType": "Lead",
     "experience": "3-6 yrs",
@@ -10290,14 +10290,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 36
+    "applicantCount": 49
   },
   {
     "id": "job-25d1d4e4",
     "title": "Senior Product Manager",
     "company": "Finom",
     "companyInitials": "FI",
-    "companyColor": "#CA8A04",
+    "companyColor": "#0D9488",
     "roleCategory": "Senior Product Manager",
     "shortRoleType": "SPM",
     "experience": "3-6 yrs",
@@ -10334,14 +10334,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 17
+    "applicantCount": 44
   },
   {
     "id": "job-a58fd9cc",
     "title": "Engineering Manager, Ads Product Catalogs",
     "company": "reddit",
     "companyInitials": "RE",
-    "companyColor": "#0891B2",
+    "companyColor": "#059669",
     "roleCategory": "Product Manager",
     "shortRoleType": "PM",
     "experience": "3-6 yrs",
@@ -10378,14 +10378,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 13
+    "applicantCount": 43
   },
   {
     "id": "job-99891a47",
     "title": "Staff Product Manager User Growth",
     "company": "Sermo",
     "companyInitials": "SE",
-    "companyColor": "#0D9488",
+    "companyColor": "#D97706",
     "roleCategory": "Senior Product Manager",
     "shortRoleType": "SPM",
     "experience": "2-5 yrs",
@@ -10424,9 +10424,9 @@
       "User Discovery",
       "Roadmapping"
     ],
-    "isFeatured": true,
-    "isUrgent": false,
-    "applicantCount": 48
+    "isFeatured": false,
+    "isUrgent": true,
+    "applicantCount": 64
   },
   {
     "id": "job-5208a7ba",
@@ -10521,7 +10521,7 @@
     "title": "Senior Product Manager, Software Delivery",
     "company": "Comind",
     "companyInitials": "CO",
-    "companyColor": "#D97706",
+    "companyColor": "#2563EB",
     "roleCategory": "Senior Product Manager",
     "shortRoleType": "SPM",
     "experience": "3-6 yrs",
@@ -10558,14 +10558,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 15
+    "applicantCount": 28
   },
   {
     "id": "job-ca34e233",
     "title": "Senior Manager, Product Strategy & Operations, DashOS",
     "company": "Deliveroo",
     "companyInitials": "DE",
-    "companyColor": "#D97706",
+    "companyColor": "#0891B2",
     "roleCategory": "Senior Product Manager",
     "shortRoleType": "SPM",
     "experience": "3-6 yrs",
@@ -10602,7 +10602,7 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 19
+    "applicantCount": 29
   },
   {
     "id": "job-268b01ec",
@@ -10741,7 +10741,7 @@
     "title": "Senior Product Manager",
     "company": "Swile",
     "companyInitials": "SW",
-    "companyColor": "#0891B2",
+    "companyColor": "#DC2626",
     "roleCategory": "Senior Product Manager",
     "shortRoleType": "SPM",
     "experience": "3-6 yrs",
@@ -10778,14 +10778,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 35
+    "applicantCount": 47
   },
   {
     "id": "job-1b847237",
     "title": "Sr Product Manager - SRM Module (H/F)",
     "company": "Ivalua",
     "companyInitials": "IV",
-    "companyColor": "#D97706",
+    "companyColor": "#4F46E5",
     "roleCategory": "Senior Product Manager",
     "shortRoleType": "SPM",
     "experience": "3-6 yrs",
@@ -10822,7 +10822,7 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 33
+    "applicantCount": 10
   },
   {
     "id": "job-636c0e0f",
@@ -10866,7 +10866,7 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 16
+    "applicantCount": 10
   },
   {
     "id": "job-eab624ce",
@@ -10957,7 +10957,7 @@
     ],
     "isFeatured": true,
     "isUrgent": true,
-    "applicantCount": 42
+    "applicantCount": 108
   },
   {
     "id": "job-3e8540a9",
@@ -11004,7 +11004,7 @@
     ],
     "isFeatured": true,
     "isUrgent": true,
-    "applicantCount": 53
+    "applicantCount": 72
   },
   {
     "id": "job-b64acadb",
@@ -11052,7 +11052,7 @@
     ],
     "isFeatured": true,
     "isUrgent": false,
-    "applicantCount": 127
+    "applicantCount": 121
   },
   {
     "id": "job-fd0de674",
@@ -11100,7 +11100,7 @@
     ],
     "isFeatured": true,
     "isUrgent": false,
-    "applicantCount": 65
+    "applicantCount": 27
   },
   {
     "id": "job-27948da3",
@@ -11147,7 +11147,7 @@
     ],
     "isFeatured": false,
     "isUrgent": true,
-    "applicantCount": 45
+    "applicantCount": 72
   },
   {
     "id": "job-401fff6a",
@@ -11195,7 +11195,7 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 112
+    "applicantCount": 25
   },
   {
     "id": "job-94148ccd",
@@ -11242,14 +11242,14 @@
     ],
     "isFeatured": true,
     "isUrgent": true,
-    "applicantCount": 57
+    "applicantCount": 67
   },
   {
     "id": "job-bb16676e",
     "title": "Forward Deployed Product Manager New Verticals",
     "company": "Midstream Health",
     "companyInitials": "MI",
-    "companyColor": "#9333EA",
+    "companyColor": "#059669",
     "roleCategory": "Product Manager",
     "shortRoleType": "PM",
     "experience": "2-5 yrs",
@@ -11290,14 +11290,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 54
+    "applicantCount": 84
   },
   {
     "id": "job-2cd138b0",
     "title": "Senior Product Manager",
     "company": "Pencil",
     "companyInitials": "PE",
-    "companyColor": "#7C3AED",
+    "companyColor": "#475569",
     "roleCategory": "Senior Product Manager",
     "shortRoleType": "SPM",
     "experience": "2-5 yrs",
@@ -11337,15 +11337,15 @@
       "Roadmapping"
     ],
     "isFeatured": false,
-    "isUrgent": false,
-    "applicantCount": 78
+    "isUrgent": true,
+    "applicantCount": 25
   },
   {
     "id": "job-7f54e664",
     "title": "Director of Product Management and IT Operations",
     "company": "Self Bill Pro",
     "companyInitials": "SE",
-    "companyColor": "#059669",
+    "companyColor": "#EA580C",
     "roleCategory": "Product Lead / Director",
     "shortRoleType": "Lead",
     "experience": "2-5 yrs",
@@ -11385,15 +11385,15 @@
       "Roadmapping"
     ],
     "isFeatured": false,
-    "isUrgent": false,
-    "applicantCount": 20
+    "isUrgent": true,
+    "applicantCount": 21
   },
   {
     "id": "job-fd0fb2fb",
     "title": "Principal Product Manager Strategic Initiatives",
     "company": "Thyme Care",
     "companyInitials": "TH",
-    "companyColor": "#9333EA",
+    "companyColor": "#0D9488",
     "roleCategory": "Senior Product Manager",
     "shortRoleType": "SPM",
     "experience": "2-5 yrs",
@@ -11433,15 +11433,15 @@
       "Roadmapping"
     ],
     "isFeatured": true,
-    "isUrgent": false,
-    "applicantCount": 55
+    "isUrgent": true,
+    "applicantCount": 88
   },
   {
     "id": "job-dddc7bbd",
     "title": "Technical Product Manager AI Stockbroking App",
     "company": "Bjak",
     "companyInitials": "BJ",
-    "companyColor": "#4F46E5",
+    "companyColor": "#16A34A",
     "roleCategory": "Technical Product Manager",
     "shortRoleType": "TPM",
     "experience": "2-5 yrs",
@@ -11480,16 +11480,16 @@
       "User Discovery",
       "Roadmapping"
     ],
-    "isFeatured": true,
-    "isUrgent": true,
-    "applicantCount": 54
+    "isFeatured": false,
+    "isUrgent": false,
+    "applicantCount": 92
   },
   {
     "id": "job-36f7999d",
     "title": "Senior Growth Product Manager AI Native",
     "company": "Magic Eden",
     "companyInitials": "MA",
-    "companyColor": "#7C3AED",
+    "companyColor": "#2563EB",
     "roleCategory": "Senior Product Manager",
     "shortRoleType": "SPM",
     "experience": "2-5 yrs",
@@ -11528,16 +11528,16 @@
       "User Discovery",
       "Roadmapping"
     ],
-    "isFeatured": true,
-    "isUrgent": false,
-    "applicantCount": 83
+    "isFeatured": false,
+    "isUrgent": true,
+    "applicantCount": 60
   },
   {
     "id": "job-6e119206",
     "title": "Product Manager AI",
     "company": "YipitData",
     "companyInitials": "YI",
-    "companyColor": "#DC2626",
+    "companyColor": "#CA8A04",
     "roleCategory": "AI & Growth PM",
     "shortRoleType": "AI PM",
     "experience": "2-5 yrs",
@@ -11576,16 +11576,16 @@
       "User Discovery",
       "Roadmapping"
     ],
-    "isFeatured": false,
+    "isFeatured": true,
     "isUrgent": false,
-    "applicantCount": 68
+    "applicantCount": 58
   },
   {
     "id": "job-9ee75778",
     "title": "Sr. Product Operations Manager, Falcon Complete (Remote)",
     "company": "CrowdStrike",
     "companyInitials": "CR",
-    "companyColor": "#9333EA",
+    "companyColor": "#7C3AED",
     "roleCategory": "Senior Product Manager",
     "shortRoleType": "SPM",
     "experience": "2-5 yrs",
@@ -11622,14 +11622,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 45
+    "applicantCount": 68
   },
   {
     "id": "job-9ff2391e",
     "title": "Product Manager",
     "company": "Super Dispatch",
     "companyInitials": "SU",
-    "companyColor": "#475569",
+    "companyColor": "#0284C7",
     "roleCategory": "Product Manager",
     "shortRoleType": "PM",
     "experience": "2-5 yrs",
@@ -11664,9 +11664,9 @@
       "User Discovery",
       "Roadmapping"
     ],
-    "isFeatured": true,
-    "isUrgent": true,
-    "applicantCount": 95
+    "isFeatured": false,
+    "isUrgent": false,
+    "applicantCount": 28
   },
   {
     "id": "job-6b555ea4",
@@ -11708,16 +11708,16 @@
       "User Discovery",
       "Roadmapping"
     ],
-    "isFeatured": true,
-    "isUrgent": true,
-    "applicantCount": 16
+    "isFeatured": false,
+    "isUrgent": false,
+    "applicantCount": 85
   },
   {
     "id": "job-84c6a821",
     "title": "Product Owner, Integrations",
     "company": "agiloft",
     "companyInitials": "AG",
-    "companyColor": "#E11D48",
+    "companyColor": "#DC2626",
     "roleCategory": "Product Owner",
     "shortRoleType": "PO",
     "experience": "2-5 yrs",
@@ -11752,16 +11752,16 @@
       "User Discovery",
       "Roadmapping"
     ],
-    "isFeatured": false,
-    "isUrgent": false,
-    "applicantCount": 52
+    "isFeatured": true,
+    "isUrgent": true,
+    "applicantCount": 83
   },
   {
     "id": "job-653fabf2",
     "title": "Head of Product",
     "company": "Impruvon",
     "companyInitials": "IM",
-    "companyColor": "#0284C7",
+    "companyColor": "#7C3AED",
     "roleCategory": "Product Lead / Director",
     "shortRoleType": "Lead",
     "experience": "2-5 yrs",
@@ -11798,14 +11798,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 53
+    "applicantCount": 80
   },
   {
     "id": "job-0ea9d412",
     "title": "Senior Product Manager",
     "company": "Intermedia",
     "companyInitials": "IN",
-    "companyColor": "#475569",
+    "companyColor": "#7C3AED",
     "roleCategory": "Senior Product Manager",
     "shortRoleType": "SPM",
     "experience": "2-5 yrs",
@@ -11840,16 +11840,16 @@
       "User Discovery",
       "Roadmapping"
     ],
-    "isFeatured": false,
-    "isUrgent": false,
-    "applicantCount": 25
+    "isFeatured": true,
+    "isUrgent": true,
+    "applicantCount": 72
   },
   {
     "id": "job-bf9079eb",
     "title": "Sr. Product Manager - AI Builder",
     "company": "Intermedia",
     "companyInitials": "IN",
-    "companyColor": "#0D9488",
+    "companyColor": "#E11D48",
     "roleCategory": "Senior Product Manager",
     "shortRoleType": "SPM",
     "experience": "2-5 yrs",
@@ -11884,16 +11884,16 @@
       "User Discovery",
       "Roadmapping"
     ],
-    "isFeatured": true,
-    "isUrgent": false,
-    "applicantCount": 77
+    "isFeatured": false,
+    "isUrgent": true,
+    "applicantCount": 33
   },
   {
     "id": "job-9c451f26",
     "title": "Director - Product Management",
     "company": "WNS Global Services",
     "companyInitials": "WN",
-    "companyColor": "#CA8A04",
+    "companyColor": "#4F46E5",
     "roleCategory": "Product Lead / Director",
     "shortRoleType": "Lead",
     "experience": "2-5 yrs",
@@ -11928,16 +11928,16 @@
       "User Discovery",
       "Roadmapping"
     ],
-    "isFeatured": true,
+    "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 64
+    "applicantCount": 19
   },
   {
     "id": "job-829320ea",
     "title": "Product Manager",
     "company": "EULER",
     "companyInitials": "EU",
-    "companyColor": "#9333EA",
+    "companyColor": "#2563EB",
     "roleCategory": "Product Manager",
     "shortRoleType": "PM",
     "experience": "2-5 yrs",
@@ -11972,16 +11972,16 @@
       "User Discovery",
       "Roadmapping"
     ],
-    "isFeatured": true,
+    "isFeatured": false,
     "isUrgent": true,
-    "applicantCount": 61
+    "applicantCount": 18
   },
   {
     "id": "job-305554ee",
     "title": "Senior Product Manager, Custody",
     "company": "Paxos",
     "companyInitials": "PA",
-    "companyColor": "#DC2626",
+    "companyColor": "#4F46E5",
     "roleCategory": "Senior Product Manager",
     "shortRoleType": "SPM",
     "experience": "2-5 yrs",
@@ -12017,15 +12017,15 @@
       "Roadmapping"
     ],
     "isFeatured": false,
-    "isUrgent": true,
-    "applicantCount": 51
+    "isUrgent": false,
+    "applicantCount": 46
   },
   {
     "id": "job-1cc4307d",
     "title": "Lead Product Manager, Financial Institutions",
     "company": "TRM Labs",
     "companyInitials": "TR",
-    "companyColor": "#16A34A",
+    "companyColor": "#0D9488",
     "roleCategory": "Product Lead / Director",
     "shortRoleType": "Lead",
     "experience": "2-5 yrs",
@@ -12060,16 +12060,16 @@
       "User Discovery",
       "Roadmapping"
     ],
-    "isFeatured": false,
-    "isUrgent": false,
-    "applicantCount": 66
+    "isFeatured": true,
+    "isUrgent": true,
+    "applicantCount": 76
   },
   {
     "id": "job-14fa86fd",
     "title": "Senior Product Manager, Offers & Loyalty Partnerships",
     "company": "Hopper",
     "companyInitials": "HO",
-    "companyColor": "#9333EA",
+    "companyColor": "#475569",
     "roleCategory": "Senior Product Manager",
     "shortRoleType": "SPM",
     "experience": "2-5 yrs",
@@ -12105,15 +12105,15 @@
       "Roadmapping"
     ],
     "isFeatured": false,
-    "isUrgent": false,
-    "applicantCount": 61
+    "isUrgent": true,
+    "applicantCount": 47
   },
   {
     "id": "job-adc503d9",
     "title": "Product Manager, Developer Ecosystem",
     "company": "Reddit",
     "companyInitials": "RE",
-    "companyColor": "#0D9488",
+    "companyColor": "#059669",
     "roleCategory": "Product Manager",
     "shortRoleType": "PM",
     "experience": "2-5 yrs",
@@ -12150,14 +12150,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 51
+    "applicantCount": 68
   },
   {
     "id": "job-425799f0",
     "title": "Sr. Technology Partner Director, Product Partnerships",
     "company": "Databricks",
     "companyInitials": "DA",
-    "companyColor": "#0D9488",
+    "companyColor": "#059669",
     "roleCategory": "Senior Product Manager",
     "shortRoleType": "SPM",
     "experience": "2-5 yrs",
@@ -12192,9 +12192,9 @@
       "User Discovery",
       "Roadmapping"
     ],
-    "isFeatured": true,
-    "isUrgent": false,
-    "applicantCount": 89
+    "isFeatured": false,
+    "isUrgent": true,
+    "applicantCount": 59
   },
   {
     "id": "job-d58fd88a",
@@ -12381,7 +12381,7 @@
     "title": "Product Manager - New york",
     "company": "Conveo.ai",
     "companyInitials": "CO",
-    "companyColor": "#475569",
+    "companyColor": "#16A34A",
     "companyLogoUrl": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/12/c2374c9b85af-221.webp",
     "roleCategory": "Product Manager",
     "shortRoleType": "PM",
@@ -12420,16 +12420,16 @@
       "PRD Writing",
       "GTM"
     ],
-    "isFeatured": false,
+    "isFeatured": true,
     "isUrgent": false,
-    "applicantCount": 63
+    "applicantCount": 34
   },
   {
     "id": "job-6488b162",
     "title": "Product Manager",
     "company": "Nira Energy",
     "companyInitials": "NI",
-    "companyColor": "#475569",
+    "companyColor": "#0284C7",
     "companyLogoUrl": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/12/8ad0fa758d83-221.webp",
     "roleCategory": "Product Manager",
     "shortRoleType": "PM",
@@ -12468,16 +12468,16 @@
       "PRD Writing",
       "GTM"
     ],
-    "isFeatured": true,
+    "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 30
+    "applicantCount": 80
   },
   {
     "id": "job-6a9fda71",
     "title": "Product Manager",
     "company": "Pika",
     "companyInitials": "PI",
-    "companyColor": "#7C3AED",
+    "companyColor": "#059669",
     "companyLogoUrl": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/12/1b068080685d-221.webp",
     "roleCategory": "Product Manager",
     "shortRoleType": "PM",
@@ -12518,14 +12518,14 @@
     ],
     "isFeatured": true,
     "isUrgent": false,
-    "applicantCount": 71
+    "applicantCount": 70
   },
   {
     "id": "job-17d18128",
     "title": "Principal/Staff Product Manager, Risk Advisory",
     "company": "Fieldguide",
     "companyInitials": "FI",
-    "companyColor": "#16A34A",
+    "companyColor": "#0891B2",
     "companyLogoUrl": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/08/afa73463-221.png",
     "roleCategory": "Senior Product Manager",
     "shortRoleType": "SPM",
@@ -12564,16 +12564,16 @@
       "PRD Writing",
       "GTM"
     ],
-    "isFeatured": false,
+    "isFeatured": true,
     "isUrgent": false,
-    "applicantCount": 29
+    "applicantCount": 68
   },
   {
     "id": "job-6fd3697d",
     "title": "Head of Product, PAYO Digital Bank - Stablecoin",
     "company": "Payoneer",
     "companyInitials": "PA",
-    "companyColor": "#059669",
+    "companyColor": "#9333EA",
     "companyLogoUrl": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2022/02/a5d57d3efdaeb953b01f0be13bbff60b.jpg",
     "roleCategory": "Product Lead / Director",
     "shortRoleType": "Lead",
@@ -12612,16 +12612,16 @@
       "PRD Writing",
       "GTM"
     ],
-    "isFeatured": true,
+    "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 70
+    "applicantCount": 40
   },
   {
     "id": "job-714aec18",
     "title": "Junior Product Manager (UK Based)",
     "company": "Kyra",
     "companyInitials": "KY",
-    "companyColor": "#E11D48",
+    "companyColor": "#059669",
     "companyLogoUrl": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/12/9a75dbcc9d59-221.webp",
     "roleCategory": "Associate Product Manager",
     "shortRoleType": "APM",
@@ -12662,14 +12662,14 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 49
+    "applicantCount": 78
   },
   {
     "id": "job-36799315",
     "title": "Principal Product Manager - Professional Trading Tools & Experience",
     "company": "OKX",
     "companyInitials": "OK",
-    "companyColor": "#CA8A04",
+    "companyColor": "#E11D48",
     "companyLogoUrl": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/06/c6a69151-221-1.png",
     "roleCategory": "Senior Product Manager",
     "shortRoleType": "SPM",
@@ -12708,9 +12708,9 @@
       "PRD Writing",
       "GTM"
     ],
-    "isFeatured": false,
+    "isFeatured": true,
     "isUrgent": false,
-    "applicantCount": 46
+    "applicantCount": 80
   },
   {
     "id": "job-e463fdcb",
@@ -12758,7 +12758,7 @@
     ],
     "isFeatured": true,
     "isUrgent": false,
-    "applicantCount": 60
+    "applicantCount": 25
   },
   {
     "id": "job-ba2abd05",
@@ -12806,14 +12806,14 @@
     ],
     "isFeatured": true,
     "isUrgent": false,
-    "applicantCount": 32
+    "applicantCount": 20
   },
   {
     "id": "job-cd2e2cab",
     "title": "Product Lead - AI Investing",
     "company": "BJAK",
     "companyInitials": "BJ",
-    "companyColor": "#16A34A",
+    "companyColor": "#2563EB",
     "companyLogoUrl": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/11/3597740ddc1e-221.webp",
     "roleCategory": "AI & Growth PM",
     "shortRoleType": "AI PM",
@@ -12854,14 +12854,14 @@
     ],
     "isFeatured": true,
     "isUrgent": false,
-    "applicantCount": 22
+    "applicantCount": 45
   },
   {
     "id": "job-bb52e4d6",
     "title": "Principal Product Manager, Fraud and Risk",
     "company": "Proof",
     "companyInitials": "PR",
-    "companyColor": "#E11D48",
+    "companyColor": "#0284C7",
     "companyLogoUrl": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2022/01/aae5d762-221.jpeg",
     "roleCategory": "Senior Product Manager",
     "shortRoleType": "SPM",
@@ -12900,16 +12900,16 @@
       "PRD Writing",
       "GTM"
     ],
-    "isFeatured": false,
+    "isFeatured": true,
     "isUrgent": false,
-    "applicantCount": 54
+    "applicantCount": 34
   },
   {
     "id": "job-619b734f",
     "title": "Product Owner, Growth",
     "company": "Flex",
     "companyInitials": "FL",
-    "companyColor": "#EA580C",
+    "companyColor": "#475569",
     "companyLogoUrl": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/06/7bfdefe3-221.jpeg",
     "roleCategory": "Product Owner",
     "shortRoleType": "PO",
@@ -12948,16 +12948,16 @@
       "PRD Writing",
       "GTM"
     ],
-    "isFeatured": true,
+    "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 34
+    "applicantCount": 64
   },
   {
     "id": "job-027fa192",
     "title": "Product Lead - Infrastructure",
     "company": "Supabase",
     "companyInitials": "SU",
-    "companyColor": "#9333EA",
+    "companyColor": "#16A34A",
     "companyLogoUrl": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/06/611d3bfa-221.png",
     "roleCategory": "Technical Product Manager",
     "shortRoleType": "TPM",
@@ -12998,14 +12998,14 @@
     ],
     "isFeatured": true,
     "isUrgent": false,
-    "applicantCount": 75
+    "applicantCount": 41
   },
   {
     "id": "job-e7b202b0",
     "title": "Senior Product Manager, Digital Risk Protection Takedowns",
     "company": "Recorded Future, Inc.",
     "companyInitials": "RE",
-    "companyColor": "#7C3AED",
+    "companyColor": "#0891B2",
     "companyLogoUrl": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/08/2467e1d2-221.png",
     "roleCategory": "Senior Product Manager",
     "shortRoleType": "SPM",
@@ -13046,14 +13046,14 @@
     ],
     "isFeatured": true,
     "isUrgent": false,
-    "applicantCount": 35
+    "applicantCount": 30
   },
   {
     "id": "job-b232b248",
     "title": "Director of Product, AML & Digital Asset Compliance",
     "company": "CertiK",
     "companyInitials": "CE",
-    "companyColor": "#0D9488",
+    "companyColor": "#9333EA",
     "companyLogoUrl": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2021/03/Jobicy-210308091023-955845.jpg",
     "roleCategory": "AI & Growth PM",
     "shortRoleType": "AI PM",
@@ -13092,16 +13092,16 @@
       "PRD Writing",
       "GTM"
     ],
-    "isFeatured": true,
+    "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 73
+    "applicantCount": 63
   },
   {
     "id": "job-f0938116",
     "title": "Lead Product Manager, Fan Experience",
     "company": "SeatGeek",
     "companyInitials": "SE",
-    "companyColor": "#0891B2",
+    "companyColor": "#475569",
     "companyLogoUrl": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/06/72d8f3a6-221.jpeg",
     "roleCategory": "Product Lead / Director",
     "shortRoleType": "Lead",
@@ -13142,14 +13142,14 @@
     ],
     "isFeatured": true,
     "isUrgent": false,
-    "applicantCount": 29
+    "applicantCount": 67
   },
   {
     "id": "job-ca1980a1",
     "title": "Senior Product Manager",
     "company": "Vanilla Technologies",
     "companyInitials": "VA",
-    "companyColor": "#CA8A04",
+    "companyColor": "#0284C7",
     "companyLogoUrl": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/11/64ac5619de66-221.webp",
     "roleCategory": "Senior Product Manager",
     "shortRoleType": "SPM",
@@ -13190,7 +13190,7 @@
     ],
     "isFeatured": true,
     "isUrgent": false,
-    "applicantCount": 48
+    "applicantCount": 80
   },
   {
     "id": "job-ce0d26e2",
@@ -13238,14 +13238,14 @@
     ],
     "isFeatured": true,
     "isUrgent": false,
-    "applicantCount": 64
+    "applicantCount": 52
   },
   {
     "id": "job-15806b58",
     "title": "Director, Sales GTM Business Partner (Growth, Productivity & AI Transformation)",
     "company": "Life360",
     "companyInitials": "LI",
-    "companyColor": "#D97706",
+    "companyColor": "#CA8A04",
     "companyLogoUrl": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2022/02/f269bad3-221.jpeg",
     "roleCategory": "AI & Growth PM",
     "shortRoleType": "AI PM",
@@ -13286,7 +13286,7 @@
     ],
     "isFeatured": true,
     "isUrgent": false,
-    "applicantCount": 72
+    "applicantCount": 58
   },
   {
     "id": "job-056be3b6",
@@ -13529,6 +13529,422 @@
     "applicantCount": 62
   },
   {
+    "id": "job-a2607089",
+    "title": "(Senior) Product Manager (m/w/d) – Kundenprojekte & Lieferantensteuerung Asien",
+    "company": "A-LEVEL",
+    "companyInitials": "A-",
+    "companyColor": "#9333EA",
+    "roleCategory": "Senior Product Manager",
+    "shortRoleType": "SPM",
+    "experience": "3-6 yrs",
+    "experienceLevel": "2-5 yrs",
+    "location": "Ellerau",
+    "city": "Ellerau",
+    "workType": "On-site",
+    "source": "Indeed",
+    "url": "https://www.arbeitnow.com/jobs/companies/a-level/senior-product-manager-kundenprojekte-lieferantensteuerung-asien-ellerau-170207",
+    "datePosted": "2026-12-21",
+    "relativeDate": "Today",
+    "salary": "Competitive",
+    "tags": [
+      "Product Management"
+    ],
+    "descriptionSnippet": "Carstensen Import-Export — Familienunternehmen bei Hamburg Du machst aus Ideen junger Startups fertige Produkte. Du reist zu deinen Lieferanten nach China, gibst Muster selbst frei...",
+    "fullDescription": "Carstensen Import-Export — Familienunternehmen bei Hamburg Du machst aus Ideen junger Startups fertige Produkte. Du reist zu deinen Lieferanten nach China, gibst Muster selbst frei und siehst deine Produkte später bei Marken, die du kennst – mit einem Familienunternehmen im Rücken, das dir von Anfang an vertraut. Hinter vielen bekannten Marken steckt ein Produkt, das nie jemand sieht: das Muster, das dreimal zurückging, bis Passform, Material und Preis stimmten. Bei Carstensen entsteht genau das. Wir sind ein inhabergeführtes Familienunternehmen in Ellerau bei Hamburg, über 120 Kolleg:innen, eigene Büros in Shanghai und Bangkok. Wir entwickeln und beschaffen Produkte aus Asien für Kunden, di",
+    "responsibilities": [
+      "Own backlog prioritization, user story drafting, and sprint rituals",
+      "Align stakeholder expectations with engineering roadmaps",
+      "Analyze usage drop-offs to improve retention and customer satisfaction"
+    ],
+    "requirements": [
+      "3+ years managing software products in an agile environment",
+      "Fluency in analytics, experimentation, and user experience design",
+      "Excellent cross-team communication and problem-solving skills"
+    ],
+    "keySkills": [
+      "Product Management",
+      "Agile",
+      "User Research",
+      "Metrics",
+      "Stakeholder Alignment"
+    ],
+    "isFeatured": false,
+    "isUrgent": false,
+    "applicantCount": 45
+  },
+  {
+    "id": "job-67d7d644",
+    "title": "AI Product Manager - Kundenprojekte",
+    "company": "Lucid Labs",
+    "companyInitials": "LU",
+    "companyColor": "#16A34A",
+    "roleCategory": "AI & Growth PM",
+    "shortRoleType": "AI PM",
+    "experience": "3-6 yrs",
+    "experienceLevel": "2-5 yrs",
+    "location": "Berlin",
+    "city": "Berlin",
+    "workType": "On-site",
+    "source": "Indeed",
+    "url": "https://www.arbeitnow.com/jobs/companies/lucid-labs/ai-product-manager-kundenprojekte-berlin-274017",
+    "datePosted": "2026-12-21",
+    "relativeDate": "Today",
+    "salary": "€80k - €120k",
+    "tags": [
+      "Product Management"
+    ],
+    "descriptionSnippet": "Wir begleiten den deutschen Mittelstand bei der erfolgreichen KI-Transformation und sorgen dafür, dass unsere Kunden mit der gleichen Mannschaft deutlich mehr schaffen und sich zuk...",
+    "fullDescription": "Wir begleiten den deutschen Mittelstand bei der erfolgreichen KI-Transformation und sorgen dafür, dass unsere Kunden mit der gleichen Mannschaft deutlich mehr schaffen und sich zukunftsfähig aufstellen. Uns treibt der Moment an, in dem ein Agent im Alltag läuft und ein Team plötzlich Zeit für die Arbeit hat, für die vorher keine blieb. Dazu bauen, integrieren und betreiben wir KI-Agenten und komplexe Software, die zum Beispiel Rechnungen prüfen, Anfragen einordnen oder Förderprogramme beobachten. Mit unseren Kunden arbeiten wir langfristig und partnerschaftlich zusammen und entwickeln ihre Lösungen über lange Zeit weiter. Daneben bauen wir eigene Softwareprodukte. Dafür suchen wir Verstärkun",
+    "responsibilities": [
+      "Own backlog prioritization, user story drafting, and sprint rituals",
+      "Align stakeholder expectations with engineering roadmaps",
+      "Analyze usage drop-offs to improve retention and customer satisfaction"
+    ],
+    "requirements": [
+      "3+ years managing software products in an agile environment",
+      "Fluency in analytics, experimentation, and user experience design",
+      "Excellent cross-team communication and problem-solving skills"
+    ],
+    "keySkills": [
+      "Product Management",
+      "Agile",
+      "User Research",
+      "Metrics",
+      "Stakeholder Alignment"
+    ],
+    "isFeatured": false,
+    "isUrgent": false,
+    "applicantCount": 32
+  },
+  {
+    "id": "job-bd3fc4be",
+    "title": "Senior Product Manager",
+    "company": "Shopfully",
+    "companyInitials": "SH",
+    "companyColor": "#7C3AED",
+    "roleCategory": "Senior Product Manager",
+    "shortRoleType": "SPM",
+    "experience": "3-6 yrs",
+    "experienceLevel": "2-5 yrs",
+    "location": "",
+    "city": "Remote",
+    "workType": "On-site",
+    "source": "Indeed",
+    "url": "https://www.arbeitnow.fr/jobs/companies/shopfully/senior-product-manager-353015",
+    "datePosted": "2026-12-21",
+    "relativeDate": "Today",
+    "salary": "Competitive",
+    "tags": [
+      "Product"
+    ],
+    "descriptionSnippet": "We are the platform turning browsing into shopping . We connect 200 million shoppers with deals they love while boosting local sales for hundreds of top retailers and brands. We he...",
+    "fullDescription": "We are the platform turning browsing into shopping . We connect 200 million shoppers with deals they love while boosting local sales for hundreds of top retailers and brands. We help consumers save time and money while making smart shopping decisions, and we support retailers and brands in engaging customers from online research to in-store purchases. In 2024, Shopfully joined forces with the North American company Flipp , creating a global leader in the sector. Together, we reach 400 million households and serve over 1,000 top retailers and brands across 27 markets, including Europe, Canada, the USA, Latin America, and Australia. Ready to spark your growth with us? WHO WE LOOK FOR 🦄 The Sen",
+    "responsibilities": [
+      "Own backlog prioritization, user story drafting, and sprint rituals",
+      "Align stakeholder expectations with engineering roadmaps",
+      "Analyze usage drop-offs to improve retention and customer satisfaction"
+    ],
+    "requirements": [
+      "3+ years managing software products in an agile environment",
+      "Fluency in analytics, experimentation, and user experience design",
+      "Excellent cross-team communication and problem-solving skills"
+    ],
+    "keySkills": [
+      "Product Management",
+      "Agile",
+      "User Research",
+      "Metrics",
+      "Stakeholder Alignment"
+    ],
+    "isFeatured": false,
+    "isUrgent": false,
+    "applicantCount": 23
+  },
+  {
+    "id": "job-882cd532",
+    "title": "Product Manager - B2B SaaS (Martech) - Europe",
+    "company": "Insider One",
+    "companyInitials": "IN",
+    "companyColor": "#9333EA",
+    "roleCategory": "Product Manager",
+    "shortRoleType": "PM",
+    "experience": "3-6 yrs",
+    "experienceLevel": "2-5 yrs",
+    "location": "Berlin, Germany",
+    "city": "Berlin",
+    "workType": "On-site",
+    "source": "Indeed",
+    "url": "https://www.arbeitnow.com/jobs/companies/insider-one/product-manager-b2b-saas-martech-europe-berlin-germany-175710",
+    "datePosted": "2026-12-21",
+    "relativeDate": "Today",
+    "salary": "€80k - €120k",
+    "tags": [
+      "Product Management"
+    ],
+    "descriptionSnippet": "Before jumping into all the information about the role and what you can bring to the table, let us introduce ourselves real quick. About us Insider One is the #1 platform that brin...",
+    "fullDescription": "Before jumping into all the information about the role and what you can bring to the table, let us introduce ourselves real quick. About us Insider One is the #1 platform that brings everything marketing and customer engagement teams need in one place so they can reach their peak potential and become unstoppable. Our story began with six desks and a vision to create a single platform to make industry-first technologies and emerging channels accessible to marketers worldwide. Today, Insider One is powered by 1,500+ team members representing 50+ nationalities across 30+ offices . With AI at its core and an integrated Customer Data Platform (CDP), Insider One unites data, personalization, and j",
+    "responsibilities": [
+      "Own backlog prioritization, user story drafting, and sprint rituals",
+      "Align stakeholder expectations with engineering roadmaps",
+      "Analyze usage drop-offs to improve retention and customer satisfaction"
+    ],
+    "requirements": [
+      "3+ years managing software products in an agile environment",
+      "Fluency in analytics, experimentation, and user experience design",
+      "Excellent cross-team communication and problem-solving skills"
+    ],
+    "keySkills": [
+      "Product Management",
+      "Agile",
+      "User Research",
+      "Metrics",
+      "Stakeholder Alignment"
+    ],
+    "isFeatured": false,
+    "isUrgent": false,
+    "applicantCount": 24
+  },
+  {
+    "id": "job-bb0c15b6",
+    "title": "Product Manager, Data & AI",
+    "company": "Freshpaint",
+    "companyInitials": "FR",
+    "companyColor": "#E11D48",
+    "companyLogoUrl": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/11/e74f1be9bf9b-221.webp",
+    "roleCategory": "AI & Growth PM",
+    "shortRoleType": "AI PM",
+    "experience": "2-5 yrs",
+    "experienceLevel": "2-5 yrs",
+    "location": "USA",
+    "city": "Remote",
+    "workType": "Remote",
+    "source": "LinkedIn",
+    "url": "https://jobicy.com/jobs/163491-product-manager-data-ai",
+    "datePosted": "2026-12-21",
+    "relativeDate": "Today",
+    "salary": "$110k - $160k",
+    "tags": [
+      "Product Management",
+      "Remote",
+      "SaaS",
+      "Strategy"
+    ],
+    "descriptionSnippet": "About Freshpaint : Healthcare is a $4+ trillion industry in the U.S. alone, and it’s undergoing a rapid digital transformation. Hospitals, digital health companies, and life scienc...",
+    "fullDescription": "About Freshpaint : Healthcare is a $4+ trillion industry in the U.S. alone, and it’s undergoing a rapid digital transformation. Hospitals, digital health companies, and life sciences organizations rely on analytics and advertising tools to reach patients, measure performance, and grow. But those tools weren’t built for regulated healthcare data. That creates real compliance risk and forces teams to choose between growth and privacy. Freshpaint eliminates that trade-off. We’re a privacy-first data platform that helps healthcare organizations use modern marketing and analytics tools without exposing protected health information (PHI). Freshpaint sits between a company’s website or app and the ",
+    "responsibilities": [
+      "Drive product execution from discovery through delivery and GTM launch",
+      "Partner closely with cross-functional pods of engineers and designers",
+      "Track product health metrics and synthesize customer feedback"
+    ],
+    "requirements": [
+      "2+ years experience in technical or growth product management",
+      "Strong first-principles reasoning and quantitative analytical skills",
+      "Proven success shipping B2B SaaS or consumer features"
+    ],
+    "keySkills": [
+      "Product Strategy",
+      "Telemetry",
+      "Agile",
+      "PRD Writing",
+      "GTM"
+    ],
+    "isFeatured": false,
+    "isUrgent": false,
+    "applicantCount": 43
+  },
+  {
+    "id": "job-4b4397ab",
+    "title": "Senior Product Manager (Prediction Markets)",
+    "company": "Phantom",
+    "companyInitials": "PH",
+    "companyColor": "#4F46E5",
+    "companyLogoUrl": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/08/3d0a3a49-221.png",
+    "roleCategory": "Senior Product Manager",
+    "shortRoleType": "SPM",
+    "experience": "5-8 yrs",
+    "experienceLevel": "5-8 yrs",
+    "location": "USA",
+    "city": "Remote",
+    "workType": "Remote",
+    "source": "LinkedIn",
+    "url": "https://jobicy.com/jobs/163507-senior-product-manager-prediction-markets",
+    "datePosted": "2026-12-21",
+    "relativeDate": "Today",
+    "salary": "$110k - $160k",
+    "tags": [
+      "Product Management",
+      "Remote",
+      "SaaS",
+      "Strategy"
+    ],
+    "descriptionSnippet": "Phantom is on a mission to connect the world to the freedom of open markets. Tens of millions of people all over the world use Phantom to access global markets that never close, in...",
+    "fullDescription": "Phantom is on a mission to connect the world to the freedom of open markets. Tens of millions of people all over the world use Phantom to access global markets that never close, including perpetuals, prediction markets, tokenized assets, stablecoins and memes. Phantom users are able to discover the markets that matter and the cultural moments that shape them, building conviction through real-time data and the verified performance of top traders. With self-custody and access to open networks at its core, Phantom lets them control their financial moves in the same app they use to safely store or spend money worldwide. Phantom has reached #1 in Google Play's finance category and consistently ra",
+    "responsibilities": [
+      "Drive product execution from discovery through delivery and GTM launch",
+      "Partner closely with cross-functional pods of engineers and designers",
+      "Track product health metrics and synthesize customer feedback"
+    ],
+    "requirements": [
+      "2+ years experience in technical or growth product management",
+      "Strong first-principles reasoning and quantitative analytical skills",
+      "Proven success shipping B2B SaaS or consumer features"
+    ],
+    "keySkills": [
+      "Product Strategy",
+      "Telemetry",
+      "Agile",
+      "PRD Writing",
+      "GTM"
+    ],
+    "isFeatured": true,
+    "isUrgent": false,
+    "applicantCount": 46
+  },
+  {
+    "id": "job-e9358e7e",
+    "title": "Senior Product Manager",
+    "company": "dscout",
+    "companyInitials": "DS",
+    "companyColor": "#EA580C",
+    "companyLogoUrl": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2022/03/f81f478b71cf9399121a6f91aafc0bd3.jpeg",
+    "roleCategory": "Senior Product Manager",
+    "shortRoleType": "SPM",
+    "experience": "5-8 yrs",
+    "experienceLevel": "5-8 yrs",
+    "location": "USA",
+    "city": "Remote",
+    "workType": "Remote",
+    "source": "LinkedIn",
+    "url": "https://jobicy.com/jobs/163480-senior-product-manager-19",
+    "datePosted": "2026-12-21",
+    "relativeDate": "Today",
+    "salary": "$110k - $160k",
+    "tags": [
+      "Product Management",
+      "Remote",
+      "SaaS",
+      "Strategy"
+    ],
+    "descriptionSnippet": "At Dscout , we’re building the most flexible and powerful UX research platform on the market—trusted by the world’s top brands in finance (JP Morgan Chase, Intuit, Charles Schwab,...",
+    "fullDescription": "At Dscout , we’re building the most flexible and powerful UX research platform on the market—trusted by the world’s top brands in finance (JP Morgan Chase, Intuit, Charles Schwab, PayPal), healthcare (Aya, Headspace), consumer goods (Keen, Verizon, Target, Northface), and tech (Google, Amazon, Facebook, Meta, Spotify, AirBnB). Our tools help teams deeply understand the humans behind their products, so they can build better ones. We are expanding our smart and driven team and would love for you to join us. We're looking for a Senior Product Manager in the Chicagoland area to start and lead a new team that owns how we grow and manage the panels behind Recruit. Researchers come to Dscout to fin",
+    "responsibilities": [
+      "Drive product execution from discovery through delivery and GTM launch",
+      "Partner closely with cross-functional pods of engineers and designers",
+      "Track product health metrics and synthesize customer feedback"
+    ],
+    "requirements": [
+      "2+ years experience in technical or growth product management",
+      "Strong first-principles reasoning and quantitative analytical skills",
+      "Proven success shipping B2B SaaS or consumer features"
+    ],
+    "keySkills": [
+      "Product Strategy",
+      "Telemetry",
+      "Agile",
+      "PRD Writing",
+      "GTM"
+    ],
+    "isFeatured": true,
+    "isUrgent": false,
+    "applicantCount": 44
+  },
+  {
+    "id": "job-60f76788",
+    "title": "Senior Product Manager, Customer Experience",
+    "company": "Jobber",
+    "companyInitials": "JO",
+    "companyColor": "#475569",
+    "companyLogoUrl": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/06/135a74b7-221.jpeg",
+    "roleCategory": "Senior Product Manager",
+    "shortRoleType": "SPM",
+    "experience": "5-8 yrs",
+    "experienceLevel": "5-8 yrs",
+    "location": "Canada",
+    "city": "Remote",
+    "workType": "Remote",
+    "source": "LinkedIn",
+    "url": "https://jobicy.com/jobs/163432-senior-product-manager-customer-experience",
+    "datePosted": "2026-12-21",
+    "relativeDate": "Today",
+    "salary": "$110k - $160k",
+    "tags": [
+      "Product Management",
+      "Remote",
+      "SaaS",
+      "Strategy"
+    ],
+    "descriptionSnippet": "We're looking for a Senior Product Manager to join our Customer Experience (CX) team and help shape how home service businesses get support, hear from us, and succeed with Jobber ....",
+    "fullDescription": "We're looking for a Senior Product Manager to join our Customer Experience (CX) team and help shape how home service businesses get support, hear from us, and succeed with Jobber . Jobber exists to help people in small businesses be successful. We work with small home service businesses, like your local plumbers, electricians, painters, and landscapers, to transform the way service is delivered through technology. With Jobber, they can quote, schedule, invoice, and collect payments from their customers while providing an easy and professional customer experience. Running a small business today isn't like it used to be—the way we consume and deliver service is changing rapidly, technology is ",
+    "responsibilities": [
+      "Drive product execution from discovery through delivery and GTM launch",
+      "Partner closely with cross-functional pods of engineers and designers",
+      "Track product health metrics and synthesize customer feedback"
+    ],
+    "requirements": [
+      "2+ years experience in technical or growth product management",
+      "Strong first-principles reasoning and quantitative analytical skills",
+      "Proven success shipping B2B SaaS or consumer features"
+    ],
+    "keySkills": [
+      "Product Strategy",
+      "Telemetry",
+      "Agile",
+      "PRD Writing",
+      "GTM"
+    ],
+    "isFeatured": true,
+    "isUrgent": false,
+    "applicantCount": 73
+  },
+  {
+    "id": "job-ae3e81fa",
+    "title": "Principal Product Manager, Identity & Trust",
+    "company": "Life360",
+    "companyInitials": "LI",
+    "companyColor": "#2563EB",
+    "companyLogoUrl": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2022/02/f269bad3-221.jpeg",
+    "roleCategory": "Senior Product Manager",
+    "shortRoleType": "SPM",
+    "experience": "5-8 yrs",
+    "experienceLevel": "5-8 yrs",
+    "location": "USA",
+    "city": "Remote",
+    "workType": "Remote",
+    "source": "LinkedIn",
+    "url": "https://jobicy.com/jobs/155974-principal-product-manager-identity-trust",
+    "datePosted": "2026-12-21",
+    "relativeDate": "Today",
+    "salary": "$110k - $160k",
+    "tags": [
+      "Product Management",
+      "Remote",
+      "SaaS",
+      "Strategy"
+    ],
+    "descriptionSnippet": "About Life360 Life360’s mission is to keep people close to the ones they love. Our category-leading mobile app, Tile tracking devices, and Pet GPS tracker empower members to protec...",
+    "fullDescription": "About Life360 Life360’s mission is to keep people close to the ones they love. Our category-leading mobile app, Tile tracking devices, and Pet GPS tracker empower members to protect the people, pets, and things they care about most with a range of services, including location sharing, safe driver reports, and crash detection with emergency dispatch. Life360 serves approximately 102.4 million monthly active users (MAU), as of June 30, 2026, across more than 180 countries. Life360 delivers peace of mind and enhances everyday family life with seamless coordination for all the moments that matter, big and small. By continuing to innovate and deliver for our customers, we have become a household ",
+    "responsibilities": [
+      "Drive product execution from discovery through delivery and GTM launch",
+      "Partner closely with cross-functional pods of engineers and designers",
+      "Track product health metrics and synthesize customer feedback"
+    ],
+    "requirements": [
+      "2+ years experience in technical or growth product management",
+      "Strong first-principles reasoning and quantitative analytical skills",
+      "Proven success shipping B2B SaaS or consumer features"
+    ],
+    "keySkills": [
+      "Product Strategy",
+      "Telemetry",
+      "Agile",
+      "PRD Writing",
+      "GTM"
+    ],
+    "isFeatured": false,
+    "isUrgent": false,
+    "applicantCount": 71
+  },
+  {
     "id": "job-6900691e",
     "title": "Product Owner - Core Banking & Credit Line Engine",
     "company": "CRED",
@@ -13716,7 +14132,7 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 99
+    "applicantCount": 139
   },
   {
     "id": "job-d4ff3cdd",
@@ -13764,7 +14180,7 @@
     ],
     "isFeatured": true,
     "isUrgent": false,
-    "applicantCount": 61
+    "applicantCount": 64
   },
   {
     "id": "job-e88c8870",
@@ -13811,7 +14227,7 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 86
+    "applicantCount": 139
   },
   {
     "id": "job-cbfe9db0",
@@ -13858,7 +14274,7 @@
     ],
     "isFeatured": true,
     "isUrgent": false,
-    "applicantCount": 85
+    "applicantCount": 60
   },
   {
     "id": "job-4f377857",
@@ -13905,7 +14321,7 @@
     ],
     "isFeatured": false,
     "isUrgent": true,
-    "applicantCount": 85
+    "applicantCount": 71
   },
   {
     "id": "job-e7f705b2",
@@ -13952,7 +14368,7 @@
     ],
     "isFeatured": false,
     "isUrgent": true,
-    "applicantCount": 114
+    "applicantCount": 84
   },
   {
     "id": "job-536d5b70",
@@ -13999,7 +14415,7 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 56
+    "applicantCount": 70
   },
   {
     "id": "job-3de21b74",
@@ -14047,7 +14463,7 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 50
+    "applicantCount": 68
   },
   {
     "id": "job-71b7bdec",
@@ -14094,7 +14510,7 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 87
+    "applicantCount": 79
   },
   {
     "id": "job-4ba53d5a",
@@ -14142,7 +14558,7 @@
     ],
     "isFeatured": true,
     "isUrgent": false,
-    "applicantCount": 131
+    "applicantCount": 32
   },
   {
     "id": "job-f6d5c00f",
@@ -14189,7 +14605,7 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 87
+    "applicantCount": 86
   },
   {
     "id": "job-1f9f933b",
@@ -14237,7 +14653,7 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 104
+    "applicantCount": 41
   },
   {
     "id": "job-bc11a2f9",
@@ -14285,7 +14701,7 @@
     ],
     "isFeatured": true,
     "isUrgent": false,
-    "applicantCount": 48
+    "applicantCount": 109
   },
   {
     "id": "job-434597e6",
@@ -14333,7 +14749,7 @@
     ],
     "isFeatured": true,
     "isUrgent": false,
-    "applicantCount": 113
+    "applicantCount": 139
   },
   {
     "id": "job-20c875b1",
@@ -14381,7 +14797,7 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 123
+    "applicantCount": 80
   },
   {
     "id": "job-d64f31ec",
@@ -14428,7 +14844,7 @@
     ],
     "isFeatured": true,
     "isUrgent": false,
-    "applicantCount": 69
+    "applicantCount": 125
   },
   {
     "id": "job-7177876b",
@@ -14475,7 +14891,7 @@
     ],
     "isFeatured": false,
     "isUrgent": true,
-    "applicantCount": 83
+    "applicantCount": 64
   },
   {
     "id": "job-c99f67eb",
@@ -14523,7 +14939,7 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 48
+    "applicantCount": 102
   },
   {
     "id": "job-92ecbbb9",
@@ -14571,7 +14987,7 @@
     ],
     "isFeatured": false,
     "isUrgent": true,
-    "applicantCount": 66
+    "applicantCount": 79
   },
   {
     "id": "job-6d731b42",
@@ -14619,7 +15035,7 @@
     ],
     "isFeatured": false,
     "isUrgent": true,
-    "applicantCount": 117
+    "applicantCount": 55
   },
   {
     "id": "job-846970a0",
@@ -14667,7 +15083,7 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 32
+    "applicantCount": 59
   },
   {
     "id": "job-05d354a5",
@@ -14714,7 +15130,7 @@
     ],
     "isFeatured": false,
     "isUrgent": true,
-    "applicantCount": 73
+    "applicantCount": 96
   },
   {
     "id": "job-6bfb895a",
@@ -14762,7 +15178,7 @@
     ],
     "isFeatured": true,
     "isUrgent": false,
-    "applicantCount": 42
+    "applicantCount": 86
   },
   {
     "id": "job-701aef85",
@@ -14810,6 +15226,6 @@
     ],
     "isFeatured": false,
     "isUrgent": false,
-    "applicantCount": 70
+    "applicantCount": 40
   }
 ]
